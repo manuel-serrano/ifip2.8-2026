@@ -1,0 +1,96 @@
+/*=====================================================================*/
+/*    serrano/diffusion/talk/oopsla25/listings.hss                     */
+/*    -------------------------------------------------------------    */
+/*    Author      :  manuel serrano                                    */
+/*    Creation    :  Tue May 24 09:02:20 2022                          */
+/*    Last change :  Wed Sep 17 20:00:19 2025 (serrano)                */
+/*    Copyright   :  2022-25 manuel serrano                            */
+/*    -------------------------------------------------------------    */
+/*    Listing configuration                                            */
+/*=====================================================================*/
+
+/*---------------------------------------------------------------------*/
+/*    listings ...                                                     */
+/*---------------------------------------------------------------------*/
+.listings {
+    font-size: var(--listingFontSize);
+    font-family: CourierMono;
+    width: 95%;
+    background: white;
+    text-align: left;
+    margin-left: auto;
+    margin-right: auto;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    border-left: 4px;
+    padding: 8px;
+    color: black;
+}
+
+.fontifier-prog {
+    font-family: CourierMonoBold;
+}
+
+.listings {
+    border-left: 8px solid;
+}
+
+.javascript {
+    border-left-color: var(--javascript-color);
+}
+
+.hiphop {
+    border-left-color: var(--hiphop-color);
+}
+
+/*---------------------------------------------------------------------*/
+/*    Languages fontification ...                                      */
+/*---------------------------------------------------------------------*/
+pre .fontifier-prog-reserved {
+    color: var(--purpledark);
+}
+
+/*---------------------------------------------------------------------*/
+/*    HipHop fontification                                             */
+/*---------------------------------------------------------------------*/
+pre.hiphop .fontifier-prog-reserved.hiphop {
+    background-color: var(--greydark);
+    color: white;
+    font-weight: bold;
+    border-radius: 4px;
+    padding-left: 0.1em;
+    padding-right: 0.1em;
+}
+
+pre.hiphop .fontifier-prog-reserved.module,
+pre.hiphop .fontifier-prog-reserved.loop,
+pre.hiphop .fontifier-prog-reserved.emit,
+pre.hiphop .fontifier-prog-reserved.yield,
+pre.hiphop .fontifier-prog-reserved.combine,
+pre.hiphop .fontifier-prog-reserved.inout,
+pre.hiphop .fontifier-prog-reserved.sustain,
+pre.hiphop .fontifier-prog-reserved.fork,
+pre.hiphop .fontifier-prog-reserved.par,
+pre.hiphop .fontifier-prog-reserved.suspend,
+pre.hiphop .fontifier-prog-reserved.if,
+pre.hiphop .fontifier-prog-reserved.break,
+pre.hiphop .fontifier-prog-client.signal {
+    color: var(--greendark);
+    font-weight: bold;
+}
+
+pre.hiphop .fontifier-prog-reserved.const,
+pre.hiphop .fontifier-prog-reserved.new {
+    color: var(--purple);
+    font-weight: bold;
+}
+
+pre.hiphop .fontifier-prog-string,
+pre.hiphop .fontifier-prog-template {
+    color: var(--red);
+}
+
+pre.hiphop .delay {
+    color: var(--greendark);
+    font-weight: bold;
+}

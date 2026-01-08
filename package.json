@@ -1,0 +1,22 @@
+{
+   "name": "ifip2.8",
+   "author": "Serrano",
+   "version": "1.0.0",
+   "category": "talk",
+   "title": "IFIP2.8",
+   "directory": "talk",
+   "comment": "IFIP2.8 presentation",
+   "dependencies": {
+      "@hop/hop": "https://www-sop.inria.fr/members/Manuel.Serrano/software/npmx/hop.tgz",
+      "@hop/fontifier": "https://www-sop.inria.fr/members/Manuel.Serrano/software/npmx/fontifier.tgz",
+      "@hop/hopimpress": "https://www-sop.inria.fr/members/Manuel.Serrano/software/npmx/hopimpress.tgz"
+   },
+   "scripts": {
+      "build": "node_modules/@hop/hopc/bin/hopc.mjs -o ifip2.8.mjs ifip2.8.hop.js",
+      "slides": "hop --no-zeroconf -p 8888 --so-policy ifexists ifip2.8.hop.js",
+      "slides.node": "nodejs ifip2.8.mjs",
+      "talk": "xset s off -dpms && hop --no-zeroconf -p 8888 --so-policy ifexists ifip2.8.hop.js",
+      "talk.node": "xset s off -dpms && node ifip2.8.mjs",
+      "debug": "hop --no-zeroconf -g -p 8888 --so-policy ifexists ifip2.8.hop.js"
+   }
+}
