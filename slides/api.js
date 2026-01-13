@@ -1,0 +1,38 @@
+/*=====================================================================*/
+/*    serrano/diffusion/talk/ifip2.8-2026/slides/api.js                */
+/*    -------------------------------------------------------------    */
+/*    Author      :  Manuel Serrano                                    */
+/*    Creation    :  Wed Sep 17 17:23:15 2025                          */
+/*    Last change :  Tue Jan 13 16:03:52 2026 (serrano)                */
+/*    Copyright   :  2025-26 Manuel Serrano                            */
+/*    -------------------------------------------------------------    */
+/*    Circuit compilation api                                          */
+/*=====================================================================*/
+
+/*---------------------------------------------------------------------*/
+/*    import ...                                                       */
+/*---------------------------------------------------------------------*/
+import * as impress from "@hop/hopimpress";
+import * as circuit from "@hop/hiphop/doc/circuit/circuit.mjs";
+import { svg } from "@hop/hiphop/doc/circuit/svg.mjs";
+import { LSTINPUTLISTING } from "../listings.js";
+export { api };
+
+/*---------------------------------------------------------------------*/
+/*    api ...                                                          */
+/*---------------------------------------------------------------------*/
+const api = <impress.slide title="API">
+   <div class="title">Circuit API</div>
+   <div class="svgcontainer">
+   ${svg({}, circuit.named({ name: "", wire: true }, 0, 0))}
+   </div>
+</impress.slide>
+   
+/*---------------------------------------------------------------------*/
+/*    css ...                                                          */
+/*---------------------------------------------------------------------*/
+api.css = <style>
+div.svgcontainer {
+   width: 30%;
+}
+</style>;
