@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 12:03:19 2024                          */
-/*    Last change :  Mon Jan 12 13:07:43 2026 (serrano)                */
+/*    Last change :  Tue Jan 13 17:36:01 2026 (serrano)                */
 /*    Copyright   :  2024-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP 2.8 presentation                                            */
@@ -55,6 +55,9 @@ service ifip(o) {
      <script type="importmap"> {
         "imports": {
            "@hop/hop": "${R.resolve('@hop/hop/client.mjs')}",
+           "@hop/hiphop": "${R.resolve('@hop/hiphop/hiphop-client.mjs')}",
+           "src/traffic.mjs": "${R.resolve('src/traffic.mjs')}",
+           "src/sudoku.mjs": "${R.resolve('src/sudoku.mjs')}"
         }
      }
      </script>
@@ -64,7 +67,6 @@ service ifip(o) {
         import { mach } from "src/traffic.mjs";
         import { solve } from "src/sudoku.mjs";
         import { server } from "@hop/hop";
-        import tippy from "tippy.js";
         window.mach = mach;
 
         // needed for backward compatibility with pre-es6 modules
@@ -107,6 +109,7 @@ service ifipslides(o) {
      <script type="importmap"> {
         "imports": {
            "@hop/hop": "${R.resolve('@hop/hop/client.mjs')}",
+           "@hop/hiphop": "${R.resolve('@hop/hiphop/hiphop-client.mjs')}"
         }
      }
      </script>
@@ -151,33 +154,17 @@ function slides(width, height) {
 
       <impress.row class="row-stack" data-x=0 data-y=0>
         ${title}
-        ${hhcomp}
+        ${terse}
+      </impress.row>
+   
+      <impress.row class="row-stack" data-x=${1 * (width + 128)} data-y=0>
+        ${compilation}
         ${api}
         ${pause}
         ${seq}
-        ${c}
-        ${fixnum}
-        ${tagging}
-      </impress.row>
-     
-      <impress.row class="row-stack" data-x=${width + 128} data-y=0>
-	${flonum}
-	${nan}
-	${nun}
-      </impress.row>
-      
-      <impress.row class="row-stack" data-x=${2 * (width + 128)} data-y=0>
-       	${fst}
-       	${fl}
-       	${flc}
-       	${lowb}
-       	${highb}
-       	${fstimpl}
-       	${perf}
       </impress.row>
 
-      <impress.row class="row-stack" data-x=${(longVersion ? 4 : 3) * (width + 128)} data-y=0>
-       	${conclusion}
+      <impress.row class="row-stack" data-x=${2 * (width + 128)} data-y=0>
        	${calibration}
       </impress.row>
       
@@ -187,35 +174,37 @@ function slides(width, height) {
 // chapter 1
 import { title } from "./slides/title.js";
 
-import { hhcomp } from "./slides/hhcomp.js";
+import { terse } from "./slides/terse.js";
+
+import { compilation } from "./slides/compilation.js";
 import { api } from "./slides/api.js";
 import { pause } from "./slides/pause.js";
 import { seq } from "./slides/seq.js";
 
-
-
-
-
-import { c } from "./slides/c.js";
-import { fixnum } from "./slides/fixnum.js";
-import { tagging } from "./slides/tagging.js";
-
-// chapter 2
-import { flonum } from "./slides/flonum.js";
-import { nan } from "./slides/nan.js";
-import { nun } from "./slides/nun.js";
-
-// chapter 3
-import { fst } from "./slides/fst.js";
-import { fl } from "./slides/fl.js";
-import { flc } from "./slides/flc.js";
-import { lowb } from "./slides/lowb.js";
-import { highb } from "./slides/highb.js";
-import { fstimpl } from "./slides/fstimpl.js";
-import { perf } from "./slides/perf.js";
-
+/*                                                                     */
+/*                                                                     */
+/*                                                                     */
+/*                                                                     */
+/* import { c } from "./slides/c.js";                                  */
+/* import { fixnum } from "./slides/fixnum.js";                        */
+/* import { tagging } from "./slides/tagging.js";                      */
+/*                                                                     */
+/* // chapter 2                                                        */
+/* import { flonum } from "./slides/flonum.js";                        */
+/* import { nan } from "./slides/nan.js";                              */
+/* import { nun } from "./slides/nun.js";                              */
+/*                                                                     */
+/* // chapter 3                                                        */
+/* import { fst } from "./slides/fst.js";                              */
+/* import { fl } from "./slides/fl.js";                                */
+/* import { flc } from "./slides/flc.js";                              */
+/* import { lowb } from "./slides/lowb.js";                            */
+/* import { highb } from "./slides/highb.js";                          */
+/* import { fstimpl } from "./slides/fstimpl.js";                      */
+/* import { perf } from "./slides/perf.js";                            */
+/*                                                                     */
 // conclusion
-import { conclusion } from "./slides/conclusion.js";
+/* import { conclusion } from "./slides/conclusion.js";                */
 import { calibration } from "./slides/calibration.js";
    
 console.log("browse:")

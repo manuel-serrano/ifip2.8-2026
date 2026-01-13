@@ -1,9 +1,9 @@
 /*=====================================================================*/
-/*    serrano/diffusion/talk/ifip2.8-2026/slides/hhcomp.js             */
+/*    serrano/diffusion/talk/ifip2.8-2026/slides/compilation.js        */
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Tue Jan 13 15:58:07 2026 (serrano)                */
+/*    Last change :  Tue Jan 13 17:36:11 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Circuit compilation api                                          */
@@ -15,26 +15,26 @@
 import * as impress from "@hop/hopimpress";
 import * as circuit from "@hop/hiphop/doc/circuit/circuit.mjs";
 import { svg } from "@hop/hiphop/doc/circuit/svg.mjs";
-export { hhcomp };
+export { compilation };
 
 /*---------------------------------------------------------------------*/
 /*    M ...                                                            */
 /*---------------------------------------------------------------------*/
-function M({}, t) {
+function M(attrs, t) {
    return <span>${t}</span>;
 }
 
 /*---------------------------------------------------------------------*/
 /*    O ...                                                            */
 /*---------------------------------------------------------------------*/
-function O({}, t) {
-   return <span class="mathsmallop">${t}</span>;
+function O(attrs, t) {
+   return <span class=${attrs.class}>${t}</span>;
 }
 
 /*---------------------------------------------------------------------*/
 /*    comp ...                                                         */
 /*---------------------------------------------------------------------*/
-const hhcomp = <impress.slide title="Comp compilation">
+const compilation = <impress.slide title="Comp compilation">
    <table>
       <tr class="op">
         <td>
@@ -45,8 +45,8 @@ const hhcomp = <impress.slide title="Comp compilation">
        </td>
       </tr>
       <tr>
-         <td><m>Z</m> = <m>X</m> and <m>Y</m></td>
-         <td><m>Z</m> = <m>X</m> and not <m>Y</m></td>
+         <td><m>Z</m> = <m>X</m> <o class="andop">and</o> <m>Y</m></td>
+         <td><m>Z</m> = <m>X</m> <o class="andop">and not</o> <m>Y</m></td>
       </tr>
       <tr class="op">
         <td>
@@ -56,8 +56,20 @@ const hhcomp = <impress.slide title="Comp compilation">
            ${svg({}, circuit.or({ Y: false }, "X", "Y", "Z"))}
        </td>
       <tr>
-         <td><m>Z</m> = <m>X</m> or <m>Y</m></td>
-         <td><m>Z</m> = <m>X</m> or not <m>Y</m></td>
+         <td><m>Z</m> = <m>X</m> <o class="orop">or</o> <m>Y</m></td>
+         <td><m>Z</m> = <m>X</m> <o class="orop">or not</o> <m>Y</m></td>
+      </tr>
+     </tr>
+      <tr class="op narrow">
+        <td>
+           ${svg({}, circuit.assig({width: 30}, "X", "Z"))}
+       </td>
+        <td>
+           ${svg({}, circuit.reg({ width: 30}, "X", "Z"))}
+       </td>
+      <tr>
+         <td><m>Z</m> = <m>X</m></td>
+         <td><m>Z</m> = <o class="regop">reg</o>(<m>X</m>)</td>
       </tr>
      </tr>
    </table>
@@ -66,15 +78,17 @@ const hhcomp = <impress.slide title="Comp compilation">
 /*---------------------------------------------------------------------*/
 /*    css ...                                                          */
 /*---------------------------------------------------------------------*/
-hhcomp.css = <style>
+compilation.css = <style>
 .body {
+   background-color: var(--greydark);
+   color: var(--background);
    text-align: center;
    font-size: 40%;
 }
 
 table {
-   width: 90%;
-   margin-top: 4ex;
+   width: 70%;
+   margin-top: 5ex;
    margin-left: auto;
    margin-right: auto;
 }
@@ -93,8 +107,27 @@ svg {
    height: auto;
 }
 
-svg g.logical path {
-   stroke: black;
-   stroke-width: 1px;
+svg g.logical path,
+svg g.assig path,
+svg g.reg path,
+svg .wire path,
+svg circle {
+   stroke: var(--background);
+}
+
+svg text {
+   fill: var(--background);
+}
+
+span.andop {
+   color: var(--red);
+}
+
+span.orop {
+   color: var(--orange);
+}
+
+span.regop {
+   color: var(--green);
 }
 </style>;

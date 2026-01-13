@@ -1,0 +1,78 @@
+/*=====================================================================*/
+/*    serrano/diffusion/talk/ifip2.8-2026/slides/terse.js              */
+/*    -------------------------------------------------------------    */
+/*    Author      :  Manuel Serrano                                    */
+/*    Creation    :  Tue Jan 13 18:23:31 2026                          */
+/*    Last change :  Tue Jan 13 18:49:44 2026 (serrano)                */
+/*    Copyright   :  2026 Manuel Serrano                               */
+/*    -------------------------------------------------------------    */
+/*    Terse syntax                                                     */
+/*=====================================================================*/
+
+/*---------------------------------------------------------------------*/
+/*    import ...                                                       */
+/*---------------------------------------------------------------------*/
+import * as impress from "@hop/hopimpress";
+import * as circuit from "@hop/hiphop/doc/circuit/circuit.mjs";
+import { svg } from "@hop/hiphop/doc/circuit/svg.mjs";
+export { terse };
+
+/*---------------------------------------------------------------------*/
+/*    L ...                                                            */
+/*---------------------------------------------------------------------*/
+function L(attrs, text) {
+   return <span class="L">${text}</span>;
+}
+
+/*---------------------------------------------------------------------*/
+/*    terse ...                                                        */
+/*---------------------------------------------------------------------*/
+const terse = <impress.slide title="Terse syntax">
+   <table>
+   <tr><th><tt>yield</tt></th><td>1</td></tr>
+   <tr><th><tt>emit S()</tt></th><td>!<l>s</l></td></tr>
+   <tr><th><tt>if (S.now) <l>p</l> else <l>q</l></tt></th><td><l>s</l> ? <l>p</l>, <l>q</l></td></tr>
+   <tr><th><tt>suspend { <l>p</l> } when (S.now)</tt></th><td><l>s</l> &sup; <l>p</l></td></tr>
+   <tr><th><tt><l>p</l>;<l>q</l></tt></th><td><l>p</l>;<l>q</l></td></tr>
+   <tr><th><tt>loop { <l>p</l> }</tt></th><td><l>p</l>*</td></tr>
+   <tr><th><tt>fork { <l>p</l> } par { <l>q</l> }</tt></th><td><l>p</l>|<l>q</l></td></tr>
+   <tr><th><tt>lbl: { <l>p</l> }</tt></th><td>{<l>p</l>}</td></tr>
+   <tr><th><tt>break lbl</tt></th><td><l>k</l></td></tr>
+   <tr><th><tt>signal S <l>p</l></tt></th><td><l>p</l>\<l>s</l></td></tr>
+   </table>
+</impress.slide>
+   
+/*---------------------------------------------------------------------*/
+/*    css ...                                                          */
+/*---------------------------------------------------------------------*/
+terse.css = <style>
+.body {
+   font-size: 40%;
+}
+
+table {
+   margin-left: auto;
+   margin-right: auto;
+   margin-top: 3ex;
+}
+
+table th,
+table td {
+   text-align: left;
+}
+
+table td {
+   padding-left: 1em;
+   font-size: 110%;
+   font-family: "Latin Modern Roman";
+}
+
+.L {
+   font-family: "Latin Modern Roman";
+   font-style: italic;
+}
+
+tt .L {
+   font-weight: normal;
+}
+</style>;
