@@ -1,18 +1,18 @@
 /*=====================================================================*/
-/*    serrano/diffusion/talk/oopsla25/oopsla25.hss                     */
+/*    serrano/diffusion/talk/ifip2.8-2026/ifip2.8.hss                  */
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:41:22 2015                          */
-/*    Last change :  Tue Sep 30 13:38:37 2025 (serrano)                */
-/*    Copyright   :  2015-25 Manuel Serrano                            */
+/*    Last change :  Tue Jan 13 10:12:02 2026 (serrano)                */
+/*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
-/*    OOPSLA25 presentation CSS                                        */
+/*    IFIP2.8 presentation CSS                                         */
 /*=====================================================================*/
 
 /*---------------------------------------------------------------------*/
 /*    Imports                                                          */
 /*---------------------------------------------------------------------*/
-@import 'math.hss';
+@import 'ifipmath.hss';
 @import 'fonts.hss?hss';
 @import 'theme.hss?hss';
 @import 'listings.hss?hss';
@@ -147,4 +147,29 @@ ul.center li::after {
 /*---------------------------------------------------------------------*/
 body [data-hss-tag="hopimpress-select"] {
     font-size: 150%;
+}
+
+/*---------------------------------------------------------------------*/
+/*    circuit-title                                                    */
+/*---------------------------------------------------------------------*/
+.circuit-title {
+    font-size: 100%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 1ex;
+}
+
+/*---------------------------------------------------------------------*/
+/*    svg                                                              */
+/*---------------------------------------------------------------------*/
+div.svgcontainer {
+   text-align: center;
+   margin-left: auto;
+   margin-right: auto;
+}
+
+svg {
+   width: 100%;
+   height: auto;
 }

@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 12:03:19 2024                          */
-/*    Last change :  Thu Jan  8 15:50:07 2026 (serrano)                */
+/*    Last change :  Mon Jan 12 13:07:43 2026 (serrano)                */
 /*    Copyright   :  2024-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP 2.8 presentation                                            */
@@ -18,6 +18,7 @@ import { name, slideWidth, slideHeight } from "./config.js";
 import * as fontifier from "@hop/fontifier";
 import * as impress from "@hop/hopimpress";
 import * as path from "path";
+import * as circuit from "@hop/hiphop/doc/circuit/circuit.mjs";
 
 /*---------------------------------------------------------------------*/
 /*    longVersion                                                      */
@@ -91,10 +92,11 @@ service ifip(o) {
 service ifipslides(o) {
    var width = o && "width" in o ? o.width : slideWidth;
    var height = o && "height" in o ? o.height : slideHeight;
-   
+
    return <html>
      <head css=${[fontifier.css,
 	          impress.css,
+		  circuit.css,
 	          ifip.resource("ifip2.8.hss")]}
 	   idiom="scheme"
 	   include="hop-canvas"
@@ -149,7 +151,10 @@ function slides(width, height) {
 
       <impress.row class="row-stack" data-x=0 data-y=0>
         ${title}
-        ${uniform}
+        ${hhcomp}
+        ${api}
+        ${pause}
+        ${seq}
         ${c}
         ${fixnum}
         ${tagging}
@@ -181,7 +186,16 @@ function slides(width, height) {
 
 // chapter 1
 import { title } from "./slides/title.js";
-import { uniform } from "./slides/uniform.js";
+
+import { hhcomp } from "./slides/hhcomp.js";
+import { api } from "./slides/api.js";
+import { pause } from "./slides/pause.js";
+import { seq } from "./slides/seq.js";
+
+
+
+
+
 import { c } from "./slides/c.js";
 import { fixnum } from "./slides/fixnum.js";
 import { tagging } from "./slides/tagging.js";

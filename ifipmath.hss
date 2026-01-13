@@ -1,0 +1,19 @@
+/*=====================================================================*/
+/*    serrano/diffusion/talk/ifip2.8-2026/ifipmath.hss                 */
+/*    -------------------------------------------------------------    */
+/*    Author      :  Manuel Serrano                                    */
+/*    Creation    :  Sun Aug 27 16:00:16 2017                          */
+/*    Last change :  Tue Jan 13 14:26:44 2026 (serrano)                */
+/*    Copyright   :  2017-26 Manuel Serrano                            */
+/*    -------------------------------------------------------------    */
+/*    Math style                                                       */
+/*=====================================================================*/
+
+.mathvar {
+    font-family: cmmi;
+}
+
+.mathsmallop {
+    font-size: 50%;
+    margin-bottom: 0.2ex;
+}
