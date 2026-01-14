@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Tue Jan 13 16:04:10 2026 (serrano)                */
+/*    Last change :  Wed Jan 14 12:15:22 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Sequence                                                         */
@@ -21,7 +21,7 @@ export { seq };
 /*    seq ...                                                          */
 /*---------------------------------------------------------------------*/
 const seq = <impress.slide title="Sequence">
-   <div class="circuit-title"><span class="mathvar">p;q</span></div>
+   <div class="circuit-title"><span class="mathvar">p; q</span></div>
    <div class="svgcontainer">
       ${svg({}, circuit.seq({ box: true }, "P", "Q"))}
    </div>
