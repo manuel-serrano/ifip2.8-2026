@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Wed Jan 14 11:05:26 2026 (serrano)                */
+/*    Last change :  Wed Jan 14 11:58:13 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    K0                                                               */
@@ -83,5 +83,9 @@ td.rule {
 [data-step="2"] svg text.go,
 [data-step="2"] svg text.k0 {
    fill: var(--s-rule-color);
+}
+
+[data-step="2"] math .k {
+   color: var(--s-rule-color);
 }
 </style>;

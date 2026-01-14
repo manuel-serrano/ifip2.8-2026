@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Jan 14 08:49:10 2026                          */
-/*    Last change :  Wed Jan 14 11:16:34 2026 (serrano)                */
+/*    Last change :  Wed Jan 14 11:23:13 2026 (serrano)                */
 /*    Copyright   :  2026 Manuel Serrano                               */
 /*    -------------------------------------------------------------    */
 /*    Semantics rules                                                  */
@@ -12,14 +12,14 @@
 /*---------------------------------------------------------------------*/
 /*    The module                                                       */
 /*---------------------------------------------------------------------*/
-export { S_TERM, S_PAUSE, R_PAUSE };
+export { S_TERM, S_PAUSE, R_PAUSE, S_EMIT };
 
 /*---------------------------------------------------------------------*/
 /*    Math aliases ...                                                 */
 /*---------------------------------------------------------------------*/
 const MN = (attrs, v) => <math:mn class=${attrs?.class ?? "mn"}>${v}</math:mn>;
 const MI = (attrs, v) => <math:mi class=${attrs?.class ?? "mi"}>${v}</math:mi>;
-const MO = (attrs, v) => <math:mo>${v}</math:mo>;
+const MO = (attrs, v) => <math:mo class=${attrs?.class ?? "mo"}>${v}</math:mo>;
 const MIT = (attrs, v) => <math:mtext class=${attrs?.class ?? "mi"}>${v}</math:mtext>;
 const MOVER = (attrs, a, b) => <math:mover class=${attrs?.class ?? "mover"}>${a}${b}</math:mover>;
 
@@ -141,4 +141,38 @@ function R_PAUSE(attrs) {
       <td class="mathfont name">(r-pause)</td>
     </tr>
   </table>;
+}
+
+/*---------------------------------------------------------------------*/
+/*    S_EMIT ...                                                       */
+/*---------------------------------------------------------------------*/
+function S_EMIT(attrs) {
+   return <table class="semantics-rule s_emit">
+      <tr>
+        <td class="before">
+          <math><mo>!</mo><mit>s</mit></math>
+        </td>
+        <td class="transition">
+          <math>
+            <math:mtable columnalign="center">
+              <math:mtr>
+                 <math:mtd> <mo>{</mo><mit class="s mi">s</mit><mo class="sup">+</mo><mo>}</mo>,<mn class="k">0</mn></math:mtd>
+              </math:mtr>
+              <math:mtr>
+                <math:mtd>
+                  <mo stretchy="true">&#x27F6;</mo>
+                </math:mtd>
+              </math:mtr>
+              <math:mtr>
+                <math:mtd><mit>E</mit></math:mtd>
+              </math:mtr>
+            </math:mtable>
+          </math>
+        </td>
+        <td class="after">
+          <math><mo>!</mo><mit>s</mit></math>
+        </td>
+        <td class="mathfont name">(s-emit)</td>
+      </tr>
+    </table>;
 }

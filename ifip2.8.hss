@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:41:22 2015                          */
-/*    Last change :  Wed Jan 14 08:58:37 2026 (serrano)                */
+/*    Last change :  Wed Jan 14 11:37:33 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP2.8 presentation CSS                                         */
@@ -186,6 +186,12 @@ svg {
 
 [data-hss-tag="hopimpress-slide"] math mi {
     font-style: italic;
+}
+
+[data-hss-tag="hopimpress-slide"] math mo.sup {
+    display: inline; 
+    vertical-align: super;
+    font-size: 80%;
 }
 
 [data-hss-tag="hopimpress-slide"] math mtext.mi {

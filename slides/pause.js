@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Wed Jan 14 07:51:25 2026 (serrano)                */
+/*    Last change :  Wed Jan 14 12:03:00 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Pause                                                            */
@@ -25,9 +25,9 @@ const pause = <impress.slide title="Pause" onstep=~{pauseOnStep(event)}>
    <script>
       pauseOnStep = function(e) {
 	 const el = document.getElementById("pause-reg-text");
-	 if ((e.value == 4 || e.value == 5)) {
+	 if ((e.value == 5 || e.value == 6)) {
  	    el.textContent = "1";
-	 } else if (e.value == 6) {
+	 } else if (e.value == 7) {
  	    el.textContent = "0";
 	 } else {
  	    el.textContent = "";
@@ -41,7 +41,7 @@ const pause = <impress.slide title="Pause" onstep=~{pauseOnStep(event)}>
          <S_PAUSE/>
        </td>
        <td class="circuit" rowspan="2">
-         <div class="svgcontainer" step="1-6">
+         <div class="svgcontainer" step="1-7">
            ${svg({}, circuit.pause({ id: "pause", box: true }))}
          </div>
        </td>
@@ -88,39 +88,44 @@ td.rule {
    opacity: 0;
 }
 
-[data-step="3"] .s_pause .name,
+[data-step="7"] .susp,
+[data-step="7"] .kill,
+[data-step="7"] .susp_and_not_kill_and_reg,
+[data-step="6"] .susp,
+[data-step="6"] .kill,
+[data-step="6"] .susp_and_not_kill_and_reg,
+[data-step="5"] .susp,
+[data-step="5"] .kill,
+[data-step="5"] .susp_and_not_kill_and_reg,
+[data-step="4"] .susp,
+[data-step="4"] .kill,
+[data-step="4"] .susp_and_not_kill_and_reg,
+[data-step="3"] .susp,
+[data-step="3"] .kill,
+[data-step="3"] .susp_and_not_kill_and_reg {
+   opacity: 0.3;
+}
+
 [data-step="4"] .s_pause .name,
-[data-step="3"] .s_pause .k,
-[data-step="4"] .s_pause .k {
+[data-step="4"] .s_pause .k,
+[data-step="5"] .s_pause .name,
+[data-step="5"] .s_pause .k {
    color: var(--s-rule-color);
 }
 
-[data-step="3"] td.s_pause,
-[data-step="4"] td.s_pause {
+[data-step="4"] td.s_pause,
+[data-step="5"] td.s_pause {
    border-color: var(--s-rule-color);
 }
 
-[data-step="3"] svg text.go,
-[data-step="3"] svg text.k1 {
+[data-step="4"] svg text.go,
+[data-step="4"] svg text.k1 {
    fill: var(--s-rule-color);
 }
-[data-step="3"] svg .go path,
-[data-step="3"] svg .toreg path,
-[data-step="3"] svg .go_and_not_kill path,
-[data-step="3"] svg .k1 path {
-   transition: 1s all;
-   stroke-width: 2;
-   stroke: var(--s-rule-color);
-}
-[data-step="3"] svg circle.go {
-   fill: var(--s-rule-color);
-}
-
 [data-step="4"] svg .go path,
 [data-step="4"] svg .toreg path,
 [data-step="4"] svg .go_and_not_kill path,
-[data-step="4"] svg .k1 path,
-[data-step="4"] svg .reg text {
+[data-step="4"] svg .k1 path {
    transition: 1s all;
    stroke-width: 2;
    stroke: var(--s-rule-color);
@@ -128,59 +133,72 @@ td.rule {
 [data-step="4"] svg circle.go {
    fill: var(--s-rule-color);
 }
-[data-step="4"] .s_pause .hat {
+
+[data-step="5"] svg .go path,
+[data-step="5"] svg .toreg path,
+[data-step="5"] svg .go_and_not_kill path,
+[data-step="5"] svg .k1 path,
+[data-step="5"] svg .reg text {
+   transition: 1s all;
+   stroke-width: 2;
+   stroke: var(--s-rule-color);
+}
+[data-step="5"] svg circle.go {
+   fill: var(--s-rule-color);
+}
+[data-step="5"] .s_pause .hat {
    color: var(--s-rule-color);
 }
 
-[data-step="5"] svg .reg text {
+[data-step="6"] svg .reg text {
    stroke: var(--s-rule-color);
 }
 
-[data-step="5"] .r_pause .hat {
+[data-step="6"] .r_pause .hat {
    color: var(--s-rule-color);
 }
 
-[data-step="5"] td.r_pause,
-[data-step="6"] td.r_pause {
+[data-step="6"] td.r_pause,
+[data-step="7"] td.r_pause {
    border-color: var(--r-rule-color);
 }
 
-[data-step="5"] svg text.k0,
-[data-step="5"] svg text.sel,
-[data-step="5"] svg text.res {
+[data-step="6"] svg text.k0,
+[data-step="6"] svg text.sel,
+[data-step="6"] svg text.res {
    fill: var(--r-rule-color);
 }
 
-[data-step="5"] .r_pause .name,
-[data-step="6"] .r_pause .name {
+[data-step="6"] .r_pause .name,
+[data-step="7"] .r_pause .name {
    color: var(--r-rule-color);
 }
 
-[data-step="5"] svg .res path,
-[data-step="5"] svg .k0 path,
-[data-step="5"] svg .reg.wire path,
-[data-step="5"] svg .sel.wire path,
 [data-step="6"] svg .res path,
 [data-step="6"] svg .k0 path,
 [data-step="6"] svg .reg.wire path,
-[data-step="6"] svg .sel.wire path {
+[data-step="6"] svg .sel.wire path,
+[data-step="7"] svg .res path,
+[data-step="7"] svg .k0 path,
+[data-step="7"] svg .reg.wire path,
+[data-step="7"] svg .sel.wire path {
    transition: 1s all;
    stroke-width: 2;
    stroke: var(--r-rule-color);
 }
 
-[data-step="5"] svg circle.sel,
-[data-step="6"] svg circle.sel {
+[data-step="6"] svg circle.sel,
+[data-step="7"] svg circle.sel {
    fill: var(--r-rule-color);
 }
 
-[data-step="5"] .r_pause .k,
 [data-step="6"] .r_pause .k,
-[data-step="6"] .r_pause .no-hat {
+[data-step="7"] .r_pause .k,
+[data-step="7"] .r_pause .no-hat {
    color: var(--r-rule-color);
 }
 
-[data-step="6"] svg .reg text {
+[data-step="7"] svg .reg text {
    stroke: var(--r-rule-color);
 }
 </style>;
