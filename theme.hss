@@ -1,10 +1,10 @@
 /*=====================================================================*/
-/*    serrano/diffusion/talk/oopsla25/theme.hss                        */
+/*    serrano/diffusion/talk/ifip2.8-2026/theme.hss                    */
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Mon May 23 10:35:36 2022                          */
-/*    Last change :  Wed Sep 17 19:19:02 2025 (serrano)                */
-/*    Copyright   :  2022-25 Manuel Serrano                            */
+/*    Last change :  Wed Jan 14 10:02:46 2026 (serrano)                */
+/*    Copyright   :  2022-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    ECOOP22 theme                                                    */
 /*=====================================================================*/
@@ -35,4 +35,7 @@
     --orange: #ff8d00;
     --hiphop-color: #ff8d00;
     --javascript-color: #ff3506;
+
+    --s-rule-color: #f53736;
+    --r-rule-color: #3ac9ec;
 }

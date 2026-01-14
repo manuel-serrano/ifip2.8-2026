@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Tue Jan 13 18:23:31 2026                          */
-/*    Last change :  Tue Jan 13 18:49:44 2026 (serrano)                */
+/*    Last change :  Tue Jan 13 18:55:04 2026 (serrano)                */
 /*    Copyright   :  2026 Manuel Serrano                               */
 /*    -------------------------------------------------------------    */
 /*    Terse syntax                                                     */
@@ -29,6 +29,7 @@ function L(attrs, text) {
 /*---------------------------------------------------------------------*/
 const terse = <impress.slide title="Terse syntax">
    <table>
+   <tr><th>_</th><td>0</td></tr>
    <tr><th><tt>yield</tt></th><td>1</td></tr>
    <tr><th><tt>emit S()</tt></th><td>!<l>s</l></td></tr>
    <tr><th><tt>if (S.now) <l>p</l> else <l>q</l></tt></th><td><l>s</l> ? <l>p</l>, <l>q</l></td></tr>
@@ -59,6 +60,10 @@ table {
 table th,
 table td {
    text-align: left;
+}
+
+table th {
+   padding-right: 1em;
 }
 
 table td {

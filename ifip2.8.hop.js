@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 12:03:19 2024                          */
-/*    Last change :  Tue Jan 13 17:36:01 2026 (serrano)                */
+/*    Last change :  Wed Jan 14 07:33:59 2026 (serrano)                */
 /*    Copyright   :  2024-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP 2.8 presentation                                            */
@@ -160,6 +160,7 @@ function slides(width, height) {
       <impress.row class="row-stack" data-x=${1 * (width + 128)} data-y=0>
         ${compilation}
         ${api}
+        ${k0}
         ${pause}
         ${seq}
       </impress.row>
@@ -178,6 +179,7 @@ import { terse } from "./slides/terse.js";
 
 import { compilation } from "./slides/compilation.js";
 import { api } from "./slides/api.js";
+import { k0 } from "./slides/k0.js";
 import { pause } from "./slides/pause.js";
 import { seq } from "./slides/seq.js";
 

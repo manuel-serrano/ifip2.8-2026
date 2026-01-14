@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:41:22 2015                          */
-/*    Last change :  Tue Jan 13 18:34:34 2026 (serrano)                */
+/*    Last change :  Wed Jan 14 08:58:37 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP2.8 presentation CSS                                         */
@@ -176,6 +176,44 @@ svg {
 /*---------------------------------------------------------------------*/
 /*    tt                                                               */
 /*---------------------------------------------------------------------*/
-tt {
+[data-hss-tag="hopimpress-slide"] tt {
     font-family: "CourierMono";
+}
+
+[data-hss-tag="hopimpress-slide"] math {
+    font-family: "Latin Modern Roman";
+}
+
+[data-hss-tag="hopimpress-slide"] math mi {
+    font-style: italic;
+}
+
+[data-hss-tag="hopimpress-slide"] math mtext.mi {
+    font-style: italic;
+}
+
+[data-hss-tag="hopimpress-slide"] .mathfont {
+    font-family: "Latin Modern Roman";
+    font-style: italic;
+}
+    
+    
+[data-hss-tag="hopimpress-slide"] .semantics-rule .name {
+    font-size: 90%;
+    padding-left: 1em;
+}
+
+/*---------------------------------------------------------------------*/
+/*    semantics                                                        */
+/*---------------------------------------------------------------------*/
+td.before {
+    text-align: right;
+}
+
+td.transition {
+    text-align: center;
+}
+
+td.after {
+    text-align: left;
 }

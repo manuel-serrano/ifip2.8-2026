@@ -1,0 +1,144 @@
+/*=====================================================================*/
+/*    serrano/diffusion/talk/ifip2.8-2026/slides/semantics.mjs         */
+/*    -------------------------------------------------------------    */
+/*    Author      :  Manuel Serrano                                    */
+/*    Creation    :  Wed Jan 14 08:49:10 2026                          */
+/*    Last change :  Wed Jan 14 11:16:34 2026 (serrano)                */
+/*    Copyright   :  2026 Manuel Serrano                               */
+/*    -------------------------------------------------------------    */
+/*    Semantics rules                                                  */
+/*=====================================================================*/
+
+/*---------------------------------------------------------------------*/
+/*    The module                                                       */
+/*---------------------------------------------------------------------*/
+export { S_TERM, S_PAUSE, R_PAUSE };
+
+/*---------------------------------------------------------------------*/
+/*    Math aliases ...                                                 */
+/*---------------------------------------------------------------------*/
+const MN = (attrs, v) => <math:mn class=${attrs?.class ?? "mn"}>${v}</math:mn>;
+const MI = (attrs, v) => <math:mi class=${attrs?.class ?? "mi"}>${v}</math:mi>;
+const MO = (attrs, v) => <math:mo>${v}</math:mo>;
+const MIT = (attrs, v) => <math:mtext class=${attrs?.class ?? "mi"}>${v}</math:mtext>;
+const MOVER = (attrs, a, b) => <math:mover class=${attrs?.class ?? "mover"}>${a}${b}</math:mover>;
+
+/*---------------------------------------------------------------------*/
+/*    HAT ...                                                          */
+/*---------------------------------------------------------------------*/
+function HAT(attrs, n) {
+   return <mover class="hat">${n}<mo>^</mo></mover>;
+}
+
+/*---------------------------------------------------------------------*/
+/*    S_TERM ...                                                       */
+/*---------------------------------------------------------------------*/
+function S_TERM(attrs) {
+   return <table class="semantics-rule s_term">
+      <tr>
+        <td class="before">
+          <math><mit>k</mit></math>
+        </td>
+        <td class="transition">
+          <math>
+            <math:mstyle displaystyle="true">
+              <math:mfrac linethickness="4px">>
+                <math:mrow>
+		  <math:mspace width="0.5em"/>
+		  <mit class="mi k">k</mit><mo>&#x2260;</mo><mn>1</mn>
+		  <math:mspace width="0.5em"/>
+		</math:mrow>
+                <math:mtable columnalign="center">
+                  <math:mtr>
+                    <math:mtd>
+		      <mo>&#x2205;</mo>,<mit class="mi k">k</mit>
+		    </math:mtd>
+                  </math:mtr>
+                  <math:mtr>
+                    <math:mtd>
+                      <mo stretchy="true">&#x27F6;</mo>
+                    </math:mtd>
+                  </math:mtr>
+                  <math:mtr>
+                    <math:mtd><mit>E</mit></math:mtd>
+                  </math:mtr>
+                </math:mtable>
+              </math:mfrac>
+            </math:mstyle>
+          </math>
+        </td>
+      <td class="before">
+        <math><mit>k</mit></math>
+      </td>
+      <td class="mathfont name">(s-term)</td>
+    </tr>
+  </table>;
+}
+
+/*---------------------------------------------------------------------*/
+/*    S_PAUSE ...                                                      */
+/*---------------------------------------------------------------------*/
+function S_PAUSE(attrs) {
+   return <table class="semantics-rule s_pause">
+      <tr>
+        <td class="before">
+          <math><mn>1</mn></math>
+        </td>
+        <td class="transition">
+          <math>
+            <math:mtable columnalign="center">
+              <math:mtr>
+                <math:mtd> <mo>&#x2205;</mo>,<mn class="k">1</mn></math:mtd>
+              </math:mtr>
+              <math:mtr>
+                <math:mtd>
+                  <mo stretchy="true">&#x27F6;</mo>
+                </math:mtd>
+              </math:mtr>
+              <math:mtr>
+                <math:mtd><mit>E</mit></math:mtd>
+              </math:mtr>
+            </math:mtable>
+          </math>
+        </td>
+      <td class="after">
+        <math><hat><mn>1</mn></hat></math>
+      </td>
+      <td class="mathfont name">(s-pause)</td>
+    </tr>
+  </table>;
+}
+
+/*---------------------------------------------------------------------*/
+/*    R_PAUSE ...                                                      */
+/*---------------------------------------------------------------------*/
+function R_PAUSE(attrs) {
+   return <table class="semantics-rule r_pause">
+      <tr>
+        <td class="before">
+          <math><hat><mn>1</mn></hat></math>
+        </td>
+        <td class="transition">
+          <math>
+            <math:mtable columnalign="center">
+              <math:mtr>
+                <math:mtd> <mo>&#x2205;</mo>,<mn class="k">0</mn></math:mtd>
+              </math:mtr>
+              <math:mtr>
+                <math:mtd>
+                  <mo stretchy="true">&#x27F6;</mo>
+                </math:mtd>
+              </math:mtr>
+              <math:mtr>
+                <math:mtd><mit>E</mit></math:mtd>
+              </math:mtr>
+            </math:mtable>
+          </math>
+        </td>
+      <td class="after">
+        <math><mn class="mn no-hat">1</mn></math>
+      </td>
+      <td class="mathfont name">(r-pause)</td>
+    </tr>
+  </table>;
+}
