@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 12:03:19 2024                          */
-/*    Last change :  Wed Jan 14 11:27:24 2026 (serrano)                */
+/*    Last change :  Wed Jan 14 13:32:47 2026 (serrano)                */
 /*    Copyright   :  2024-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP 2.8 presentation                                            */
@@ -164,6 +164,8 @@ function slides(width, height) {
         ${emit}
         ${pause}
         ${seq}
+        ${loop}
+        ${sustain}
       </impress.row>
 
       <impress.row class="row-stack" data-x=${2 * (width + 128)} data-y=0>
@@ -184,6 +186,8 @@ import { k0 } from "./slides/k0.js";
 import { emit } from "./slides/emit.js";
 import { pause } from "./slides/pause.js";
 import { seq } from "./slides/seq.js";
+import { loop } from "./slides/loop.js";
+import { sustain } from "./slides/sustain.js";
 
 /*                                                                     */
 /*                                                                     */

@@ -1,0 +1,37 @@
+/*=====================================================================*/
+/*    serrano/diffusion/talk/ifip2.8-2026/slides/loop.js               */
+/*    -------------------------------------------------------------    */
+/*    Author      :  Manuel Serrano                                    */
+/*    Creation    :  Wed Sep 17 17:23:15 2025                          */
+/*    Last change :  Wed Jan 14 13:48:08 2026 (serrano)                */
+/*    Copyright   :  2025-26 Manuel Serrano                            */
+/*    -------------------------------------------------------------    */
+/*    Loop                                                             */
+/*=====================================================================*/
+
+/*---------------------------------------------------------------------*/
+/*    import ...                                                       */
+/*---------------------------------------------------------------------*/
+import * as impress from "@hop/hopimpress";
+import * as circuit from "@hop/hiphop/doc/circuit/circuit.mjs";
+import { svg } from "@hop/hiphop/doc/circuit/svg.mjs";
+export { loop };
+
+/*---------------------------------------------------------------------*/
+/*    loop ...                                                         */
+/*---------------------------------------------------------------------*/
+const loop = <impress.slide title="Loop">
+   <div class="circuit-title"><span class="mathfont">p*</span></div>
+   <div class="svgcontainer">
+      ${svg({}, circuit.loop({ box: true }, "P", "Q"))}
+   </div>
+</impress.slide>
+   
+/*---------------------------------------------------------------------*/
+/*    css ...                                                          */
+/*---------------------------------------------------------------------*/
+loop.css = <style>
+div.svgcontainer {
+   width: 45%;
+}
+</style>;
