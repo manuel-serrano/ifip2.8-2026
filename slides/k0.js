@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Wed Jan 14 11:58:13 2026 (serrano)                */
+/*    Last change :  Thu Jan 15 07:55:07 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    K0                                                               */
@@ -45,6 +45,10 @@ k0.css = <style>
 div.svgcontainer {
    width: 60%;
    transition: 1s all;
+}
+
+svg .susp, svg .kill, svg .k2, svg .etc {
+   opacity: 0.3;
 }
 
 table {

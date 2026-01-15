@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:41:22 2015                          */
-/*    Last change :  Wed Jan 14 11:37:33 2026 (serrano)                */
+/*    Last change :  Thu Jan 15 08:32:54 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP2.8 presentation CSS                                         */
@@ -152,7 +152,7 @@ body [data-hss-tag="hopimpress-select"] {
 /*    circuit-title                                                    */
 /*---------------------------------------------------------------------*/
 .circuit-title {
-    font-size: 100%;
+    font-size: 80%;
     text-align: center;
     margin-left: auto;
     margin-right: auto;
@@ -203,6 +203,9 @@ svg {
     font-style: italic;
 }
     
+[data-hss-tag="hopimpress-slide"] .mathfontplain {
+    font-family: "Latin Modern Roman";
+}
     
 [data-hss-tag="hopimpress-slide"] .semantics-rule .name {
     font-size: 90%;

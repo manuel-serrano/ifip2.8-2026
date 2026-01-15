@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Tue Jan 13 18:19:43 2026 (serrano)                */
+/*    Last change :  Thu Jan 15 07:51:41 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Circuit compilation api                                          */
@@ -33,12 +33,13 @@ const api = <impress.slide title="API">
 /*---------------------------------------------------------------------*/
 api.css = <style>
 div.svgcontainer {
-   width: 30%;
+   width: 25%;
 }
 
 [data-step="1"] svg .susp,
 [data-step="1"] svg .kill,
-[data-step="1"] svg .k2 {
+[data-step="1"] svg .k2,
+[data-step="1"] svg .etc {
    opacity: 0.1;
    transition: 1s all;
 }

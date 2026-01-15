@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Tue Jan 13 17:36:11 2026 (serrano)                */
+/*    Last change :  Thu Jan 15 09:55:45 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Circuit compilation api                                          */
@@ -53,11 +53,11 @@ const compilation = <impress.slide title="Comp compilation">
            ${svg({}, circuit.or({}, "X", "Y", "Z"))}
        </td>
         <td>
-           ${svg({}, circuit.or({ Y: false }, "X", "Y", "Z"))}
+           ${svg({}, circuit.or({ Z: false }, "X", "Y", "Z"))}
        </td>
       <tr>
          <td><m>Z</m> = <m>X</m> <o class="orop">or</o> <m>Y</m></td>
-         <td><m>Z</m> = <m>X</m> <o class="orop">or not</o> <m>Y</m></td>
+         <td><m>Z</m> = <o class="orop">not</o>(<m>X</m> <o class="orop">or</o> <m>Y</m>)</td>
       </tr>
      </tr>
       <tr class="op narrow">
@@ -94,7 +94,7 @@ table {
 }
 
 table tr.op td {
-   padding-top: 2ex;
+   padding-top: 3ex;
 }
 
 table td {
@@ -103,7 +103,7 @@ table td {
 }
 
 svg {
-   width: 80%;
+   width: 60%;
    height: auto;
 }
 

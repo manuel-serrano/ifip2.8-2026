@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Wed Jan 14 12:03:00 2026 (serrano)                */
+/*    Last change :  Thu Jan 15 08:00:17 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Pause                                                            */
@@ -90,20 +90,36 @@ td.rule {
 
 [data-step="7"] .susp,
 [data-step="7"] .kill,
+[data-step="7"] .k2,
+[data-step="7"] .etc,
+[data-step="7"] .susp_and_not_kill,
 [data-step="7"] .susp_and_not_kill_and_reg,
 [data-step="6"] .susp,
 [data-step="6"] .kill,
+[data-step="6"] .k2,
+[data-step="6"] .etc,
+[data-step="6"] .susp_and_not_kill,
 [data-step="6"] .susp_and_not_kill_and_reg,
 [data-step="5"] .susp,
 [data-step="5"] .kill,
+[data-step="5"] .k2,
+[data-step="5"] .etc,
+[data-step="5"] .susp_and_not_kill,
 [data-step="5"] .susp_and_not_kill_and_reg,
 [data-step="4"] .susp,
 [data-step="4"] .kill,
+[data-step="4"] .k2,
+[data-step="4"] .etc,
+[data-step="4"] .susp_and_not_kill,
 [data-step="4"] .susp_and_not_kill_and_reg,
 [data-step="3"] .susp,
 [data-step="3"] .kill,
+[data-step="3"] .k2,
+[data-step="3"] .etc,
+[data-step="3"] .susp_and_not_kill,
 [data-step="3"] .susp_and_not_kill_and_reg {
    opacity: 0.3;
+   transition: 1s all;
 }
 
 [data-step="4"] .s_pause .name,
