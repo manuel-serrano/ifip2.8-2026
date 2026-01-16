@@ -1,10 +1,10 @@
 /*=====================================================================*/
-/*    serrano/diffusion/talk/oopsla25/config.js                        */
+/*    serrano/diffusion/talk/ifip2.8-2026/config.js                    */
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 15:39:31 2015                          */
-/*    Last change :  Wed Sep 17 16:25:19 2025 (serrano)                */
-/*    Copyright   :  2015-25 Manuel Serrano                            */
+/*    Last change :  Fri Jan 16 13:03:52 2026 (serrano)                */
+/*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    HOPJS talk configuration                                         */
 /*=====================================================================*/
@@ -28,7 +28,7 @@ const inriaSVG = path.join(ROOT, "svg/inria.svgz");
 
 
 
-export const name = "OOPSLA25";
+export const name = "IFIP2.8";
 export const impress = "hopimpress-0.6.*.hz";
 export const slideWidth = 1920, slideHeight = 1080;
 

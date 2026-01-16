@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 12:03:19 2024                          */
-/*    Last change :  Fri Jan 16 11:10:10 2026 (serrano)                */
+/*    Last change :  Fri Jan 16 13:29:04 2026 (serrano)                */
 /*    Copyright   :  2024-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP 2.8 presentation                                            */
@@ -174,6 +174,10 @@ function slides(width, height) {
       </impress.row>
       
       <impress.row class="row-stack" data-x=${3 * (width + 128)} data-y=0>
+       	${proof}
+      </impress.row>
+      
+      <impress.row class="row-stack" data-x=${4 * (width + 128)} data-y=0>
        	${calibration}
       </impress.row>
       
@@ -196,6 +200,7 @@ import { loop } from "./slides/loop.js";
 import { sustain } from "./slides/sustain.js";
 
 import { devil } from "./slides/devil.js";
+import { proof } from "./slides/proof.js";
 
 /*                                                                     */
 /*                                                                     */

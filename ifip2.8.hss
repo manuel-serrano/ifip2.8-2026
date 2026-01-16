@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:41:22 2015                          */
-/*    Last change :  Thu Jan 15 08:32:54 2026 (serrano)                */
+/*    Last change :  Fri Jan 16 13:56:38 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP2.8 presentation CSS                                         */
@@ -171,6 +171,12 @@ div.svgcontainer {
 svg {
    width: 100%;
    height: auto;
+}
+
+svg.circuit {
+   padding: 16px;
+   background-color: white;
+   border: 1px solid #ccc;
 }
 
 /*---------------------------------------------------------------------*/

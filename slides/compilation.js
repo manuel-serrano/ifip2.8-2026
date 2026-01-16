@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Thu Jan 15 09:55:45 2026 (serrano)                */
+/*    Last change :  Fri Jan 16 13:57:24 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Circuit compilation api                                          */
@@ -84,6 +84,11 @@ compilation.css = <style>
    color: var(--background);
    text-align: center;
    font-size: 40%;
+}
+
+svg {
+   background: transparent;
+   border: none;
 }
 
 table {
