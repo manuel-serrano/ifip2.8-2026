@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Tue Jan 20 08:44:07 2026 (serrano)                */
+/*    Last change :  Tue Jan 20 13:02:08 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    K0                                                               */
@@ -30,7 +30,7 @@ const k0 = <impress.slide title="K0">
        </td>
        <td class="circuit" rowspan="2">
          <div class="svgcontainer" step="1-2">
-            ${svg({}, circuit.k0({ box: true }))}
+            ${svg({}, circuit.kn({ box: true }))}
          </div>
        </td>
      </tr>

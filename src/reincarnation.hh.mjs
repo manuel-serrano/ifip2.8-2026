@@ -22,7 +22,6 @@ hiphop module() {
       
       yield;
       
-      
       if (S.pre) {
 	 emit O(true);
       } else {

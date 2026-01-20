@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Mar 19 07:14:05 2025                          */
-/*    Last change :  Tue Jan 20 08:54:12 2026 (serrano)                */
+/*    Last change :  Tue Jan 20 17:08:47 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Reincarnation                                                    */
@@ -19,13 +19,6 @@ import { V } from "../utils.mjs";
 export { reincarnation };
 
 /*---------------------------------------------------------------------*/
-/*    V ...                                                            */
-/*---------------------------------------------------------------------*/
-function V(attrs) {
-   return <span class="var">${attrs.id}</span>;
-}
-
-/*---------------------------------------------------------------------*/
 /*    reincarnation ...                                                */
 /*---------------------------------------------------------------------*/
 const reincarnation = <impress.slide title="Reincarnation">
@@ -34,12 +27,12 @@ const reincarnation = <impress.slide title="Reincarnation">
    
    <div class="scroll">
        <div class="codes">
-       <div class="terse">(!<V id="s"/>; 1; <V id="s"/>.pre ? !<V id="o"/>, 0\<V id="s"/>)*</div>
+       <div class="terse">(!<V class="var emit" id="s"/>; <span class="yield">1</span>; <V class="var read" id="s"/>.<span class="pre">pre</span> ? !<V class="var emit" id="o"/>, 0\<V class="var signal" id="s"/>)*</div>
        <div class="code" step="1-2">
          <lstinputlisting language="hiphop" src="src/reincarnation.hh.mjs" linerange="1-15"/>
        </div>
    
-       <div class="terse" step="2">(1; <V id="s"/>.pre ? !<V id="o"/>, !<V id="s"/>\<V id="s"/>)*</div>
+       <div class="terse" step="2">(<span class="yield">1</span>; <V id="s"/>.<span class="pre">pre</span> ? !<V class="var emit" id="o"/>, !<V class="var emit" id="s"/>\<V class="var signal" id="s"/>)*</div>
        <div class="code" step="2">
          <lstinputlisting language="hiphop" src="src/reincarnation.hh.mjs" linerange="17-31"/>
        </div>
@@ -52,6 +45,19 @@ const reincarnation = <impress.slide title="Reincarnation">
 /*    css ...                                                          */
 /*---------------------------------------------------------------------*/
 reincarnation.css = <style>
+.var.emit,
+.var.signal {
+  color: var(--blueviolet);
+}
+
+.yield {
+   color: var(--red);
+}
+
+.pre {
+   color: var(--orangedark);
+}
+
 .scroll {
    overflow: hidden;
    position: absolute;

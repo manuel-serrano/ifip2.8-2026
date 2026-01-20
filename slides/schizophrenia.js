@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Mar 19 07:14:05 2025                          */
-/*    Last change :  Tue Jan 20 09:15:39 2026 (serrano)                */
+/*    Last change :  Tue Jan 20 13:05:14 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Schizophrenia                                                    */
@@ -13,6 +13,8 @@
 /*    import ...                                                       */
 /*---------------------------------------------------------------------*/
 import * as impress from "hopimpress-0.6.*.hz";
+import * as circuit from "@hop/hiphop/doc/circuit/circuit.mjs";
+import { svg } from "@hop/hiphop/doc/circuit/svg.mjs";
 import { LSTINPUTLISTING } from "../listings.js";
 import { V } from "../utils.mjs";
 
@@ -21,12 +23,20 @@ export { schizophrenia };
 /*---------------------------------------------------------------------*/
 /*    z                                                                */
 /*---------------------------------------------------------------------*/
-const ze = circuit.emit({ stroke: "var(--green)", class: "sustain-emit", box: true, x: 500, y: 200 });
-const zy = circuit.pause({ stroke: "var(--blueverydark)", class: "sustain-pause", box: true, x: es.x, y: es.ly + 70});
-const zn = circuit.k0({ stroke: "var(--blueverydark)", class: "sustain-nothing", box: true, x: es.x, y: es.ly + 70});
-const zp = circuit.par({ stroke: "var(--blueverydark)", class: "sustain-par", box: true, x: es.x, y: es.ly + 70}, zn, zy);
-const zs = circuit.seq({ stroke: "var(--red)", class: "sustain-seq", box: true, x: es.x - 250, y: es.y - 100}, ze, zp);
-const zl = circuit.loop({ stroke: "var(--purpledark)", class: "sustain-loop", box: true, x: ss.x - 200, y: ss.y - 100}, zs);
+const ze = circuit.emit({ stroke: "var(--orangedark)", class: "svg-bold sustain-emit", box: true, x: 500, y: 200 });
+const zn = circuit.kn({ stroke: "var(--purpledark)", class: "svg-bold sustain-nothing", box: true, x: ze.x + 200, y: ze.ly + 130});
+const zy = circuit.pause({ stroke: "var(--blueverydark)", class: "svg-bold sustain-pause", box: true, x: zn.x, y: zn.ly + 100});
+const zp = circuit.par({ stroke: "var(--blueviolet)", class: "svg-bold sustain-par", box: true, x: ze.x, y: zn.y - 100}, zn, zy);
+const zs = circuit.seq({ stroke: "var(--red)", class: "svg-bold sustain-seq", box: true, x: ze.x - 250, y: ze.y - 100}, ze, zp);
+const zl = circuit.loop({ stroke: "var(--orange)", class: "svg-bold sustain-loop", box: true, x: zs.x - 200, y: zs.y - 100}, zs);
+
+/*---------------------------------------------------------------------*/
+/*    z                                                                */
+/*---------------------------------------------------------------------*/
+const zn2 = circuit.kn({ stroke: "var(--purpledark)", class: "svg-bold nothing", box: true, x: 500, y: 200});
+const zy2 = circuit.pause({ stroke: "var(--blueverydark)", class: "svg-bold pause", box: true, x: zn2.x, y: zn2.ly + 100});
+const zp2 = circuit.par({ stroke: "var(--blueviolet)", class: "svg-bold par", box: true, x: zn2.x - 200, y: zn2.y - 100}, zn2, zy2);
+const zl2 = circuit.loop({ stroke: "var(--orange)", class: "svg-bold loop", box: true, x: zp2.x - 300, y: zp2.y - 100}, zp2);
 
 /*---------------------------------------------------------------------*/
 /*    schizophrenia ...                                                */
@@ -37,13 +47,21 @@ const schizophrenia = <impress.slide title="Schizophrenia">
    
    <div class="scroll">
      <div class="codes">
-   <div class="terse">(!<V id="s"/>; <span class="schizo" step="1-3">(0 | </span>1<span class="schizo" step="1-3">)</span>)*</div>
-       <div class="code" step="2">
+   <div class="terse">(!<V class="var emit" id="s"/>; <span class="schizo" step="1-7">(0 | </span><span class="yield">1</span><span class="schizo" step="1-6">)</span>)*</div>
+       <div class="code" step="2-7">
          <lstinputlisting language="hiphop" src="src/schizophrenia.hh.mjs"/>
        </div>
    
-       <div class="code" step="2">
-
+       <div class="code full" step="3-4">
+          <div class="svgcontainer">
+             ${svg({}, zl)}
+          </div>
+       </div>
+   
+       <div class="code" step="4-7">
+          <div class="svgcontainer">
+             ${svg({}, zl2)}
+          </div>
        </div>
      </div>
    </div>
@@ -54,23 +72,21 @@ const schizophrenia = <impress.slide title="Schizophrenia">
 /*    css ...                                                          */
 /*---------------------------------------------------------------------*/
 schizophrenia.css = <style>
-.scroll {
-   overflow: hidden;
-   position: absolute;
-   top: 3ex;
-   left: 0.2em;
-   right: 0.2em;
-   bottom: 0;
-   height: 80%;
+div.svgcontainer {
+   width: 75%;
 }
-		 
-.codes {
-   position: absolute;
-   top: 0;
-   left: 0;
-   right: 0;
-   bottom: 0;
-   transition: 1s all;
+
+.code.full {
+      transition: 1s all;
+}
+
+.var.emit,
+.var.signal {
+  color: var(--blueviolet);
+}
+
+.yield {
+   color: var(--red);
 }
 
 .terse {
@@ -85,10 +101,38 @@ span.schizo {
    color: var(--blueverydark);
 }
 
+svg .svg-bold {
+   stroke-width: 2px;
+}
+
+svg g.box path.circuit {
+   stroke: inherit;
+}
+
 pre.hiphop .fontifier-prog-reserved.fork,
 pre.hiphop .fontifier-prog-reserved.par, 
 pre.hiphop .fontifier-prog-reserved.fork + * + .fontifier-prog-operator {
    color: var(--blueverydark);
+}
+
+.scroll {
+   overflow: hidden;
+   position: absolute;
+   top: 3ex;
+   left: 0.2em;
+   right: 0.2em;
+   bottom: 0;
+   height: 80%;
+   transition: 1s all;
+}
+		 
+.codes {
+   position: absolute;
+   top: 0;
+   left: 0;
+   right: 0;
+   bottom: 0;
+   transition: 1s all;
 }
 
 [data-step="0"] span.schizo {
@@ -99,4 +143,74 @@ pre.hiphop .fontifier-prog-reserved.fork + * + .fontifier-prog-operator {
    top: -10ex;      
 }
   
+[data-step="6"] .codes,
+[data-step="7"] .codes,
+[data-step="5"] .codes,
+[data-step="4"] .codes {
+   top: -23ex;      
+}
+  
+[data-step="6"] svg .go,
+[data-step="6"] svg .loop.k1 path,
+[data-step="6"] svg .par.sync.k0.p path,
+[data-step="6"] svg .par.k0.synck0.p path,
+[data-step="6"] svg .nothing.k0 path,
+[data-step="6"] svg .par.k1.synck1.q path,
+[data-step="6"] svg .par.synck0.synck1.p path,
+[data-step="6"] svg .go_and_not_kill path,
+[data-step="6"] svg .toreg path,
+[data-step="6"] svg .pause.k1 path,
+[data-step="6"] svg .pause.k0 path,
+[data-step="6"] svg .pause.k1 path,
+[data-step="6"] svg .go path {
+   stroke: var(--green);
+   stroke-width: 4px;
+}
+
+[data-step="6"] svg .loop.sel path,
+[data-step="6"] svg .loop.k0 path,
+[data-step="6"] svg .par.sel path,
+[data-step="6"] svg .par.sel.xem.p path,
+[data-step="6"] svg .par.xem.synck0.p path,
+[data-step="6"] svg .par.k0.synck0.q path,
+[data-step="6"] svg .par.k1.synck1.p path,
+[data-step="6"] svg .par.synck0.synck1.q path,
+[data-step="6"] svg .res path,
+[data-step="6"] svg .nothing.sel path,
+[data-step="6"] svg .nothing.k1 path,
+[data-step="6"] svg .pause.reg path,
+[data-step="6"] svg .pause.sel path,
+[data-step="6"] svg .pause.k0 path {
+   stroke: var(--red);
+   stroke-width: 4px;
+}
+
+[data-step="7"] .susp,
+[data-step="7"] .kill,
+[data-step="7"] .k2,
+[data-step="7"] .etc,
+[data-step="7"] .e,
+[data-step="7"] .e2,
+[data-step="7"] .susp_and_not_kill,
+[data-step="7"] .susp_and_not_kill_and_reg,
+[data-step="6"] .susp,
+[data-step="6"] .kill,
+[data-step="6"] .k2,
+[data-step="6"] .etc,
+[data-step="6"] .e,
+[data-step="6"] .e2,
+[data-step="6"] .susp_and_not_kill,
+[data-step="6"] .susp_and_not_kill_and_reg,
+[data-step="5"] .susp,
+[data-step="5"] .kill,
+[data-step="5"] .k2,
+[data-step="5"] .etc,
+[data-step="5"] .e,
+[data-step="5"] .e2,
+[data-step="5"] .susp_and_not_kill,
+[data-step="5"] .susp_and_not_kill_and_reg {
+   opacity: 0.3;
+   transition: 1s all;
+}
+
 </style>

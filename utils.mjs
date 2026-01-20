@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Tue Jan 20 08:42:45 2026                          */
-/*    Last change :  Tue Jan 20 08:43:05 2026 (serrano)                */
+/*    Last change :  Tue Jan 20 17:08:29 2026 (serrano)                */
 /*    Copyright   :  2026 Manuel Serrano                               */
 /*    -------------------------------------------------------------    */
 /*    Utility functions                                                */
@@ -18,6 +18,6 @@ export { V };
 /*    V ...                                                            */
 /*---------------------------------------------------------------------*/
 function V(attrs) {
-   return <span class="var">${attrs.id}</span>;
+   return <span class=${attrs.class ?? "var"}>${attrs.id}</span>;
 }
 
