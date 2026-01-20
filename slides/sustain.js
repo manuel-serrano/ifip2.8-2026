@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Thu Jan 15 08:18:37 2026 (serrano)                */
+/*    Last change :  Tue Jan 20 07:28:08 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Sustain                                                          */
@@ -41,7 +41,7 @@ const sustain = <impress.slide title="Sequence">
 /*---------------------------------------------------------------------*/
 sustain.css = <style>
 div.svgcontainer {
-   width: 75%;
+   width: 70%;
 }
 
 .L {
@@ -61,6 +61,7 @@ div.svgcontainer {
    opacity: 0;
 }
 
+[data-step="4"] .box,
 [data-step="4"] .wire,
 [data-step="4"] .label,
 [data-step="4"] .dot,

@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Thu Jan 15 07:57:27 2026 (serrano)                */
+/*    Last change :  Tue Jan 20 08:20:07 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    EMIT                                                             */
@@ -14,14 +14,14 @@
 /*---------------------------------------------------------------------*/
 import * as impress from "@hop/hopimpress";
 import * as circuit from "@hop/hiphop/doc/circuit/circuit.mjs";
-import { S_EMIT } from "./semantics.mjs";
+import { S_EMIT } from "../semantics.mjs";
 import { svg } from "@hop/hiphop/doc/circuit/svg.mjs";
 export { emit };
 
 /*---------------------------------------------------------------------*/
 /*    emit ...                                                         */
 /*---------------------------------------------------------------------*/
-const emit = <impress.slide title="EMIT">
+const emit = <impress.slide title="Emit">
    <div class="circuit-title"><span class="mathvar">!<span class="mathfont">s</span></span></div>
    <table>
      <tr>

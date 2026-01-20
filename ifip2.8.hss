@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:41:22 2015                          */
-/*    Last change :  Fri Jan 16 13:56:38 2026 (serrano)                */
+/*    Last change :  Tue Jan 20 07:19:17 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP2.8 presentation CSS                                         */
@@ -231,4 +231,21 @@ td.transition {
 
 td.after {
     text-align: left;
+}
+
+div.terse {
+    font-family: var(--terse-font);
+}
+
+div.terse .var {
+    font-style: italic;
+}
+
+/*---------------------------------------------------------------------*/
+/*    blink                                                            */
+/*---------------------------------------------------------------------*/
+@keyframes blink {
+  0%   { opacity: 1; }
+  50%  { opacity: 0; }
+  100% { opacity: 1; }
 }

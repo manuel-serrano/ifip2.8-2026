@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Tue Jan 13 18:23:31 2026                          */
-/*    Last change :  Tue Jan 13 18:55:04 2026 (serrano)                */
+/*    Last change :  Tue Jan 20 08:24:51 2026 (serrano)                */
 /*    Copyright   :  2026 Manuel Serrano                               */
 /*    -------------------------------------------------------------    */
 /*    Terse syntax                                                     */
@@ -69,7 +69,7 @@ table th {
 table td {
    padding-left: 1em;
    font-size: 110%;
-   font-family: "Latin Modern Roman";
+   font-family: var(--terse-font);
 }
 
 .L {

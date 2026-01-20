@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 12:03:19 2024                          */
-/*    Last change :  Fri Jan 16 13:29:04 2026 (serrano)                */
+/*    Last change :  Tue Jan 20 06:59:22 2026 (serrano)                */
 /*    Copyright   :  2024-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP 2.8 presentation                                            */
@@ -56,8 +56,7 @@ service ifip(o) {
         "imports": {
            "@hop/hop": "${R.resolve('@hop/hop/client.mjs')}",
            "@hop/hiphop": "${R.resolve('@hop/hiphop/hiphop-client.mjs')}",
-           "src/traffic.mjs": "${R.resolve('src/traffic.mjs')}",
-           "src/sudoku.mjs": "${R.resolve('src/sudoku.mjs')}"
+           "src/traffic.mjs": "${R.resolve('src/traffic.mjs')}"
         }
      }
      </script>
@@ -65,7 +64,6 @@ service ifip(o) {
      <script type="module">
         import { ReactiveMachine } from "@hop/hiphop";
         import { mach } from "src/traffic.mjs";
-        import { solve } from "src/sudoku.mjs";
         import { server } from "@hop/hop";
         window.mach = mach;
 
@@ -171,9 +169,12 @@ function slides(width, height) {
 
       <impress.row class="row-stack" data-x=${2 * (width + 128)} data-y=0>
        	${devil}
+       	${reincarnation}
+       	${schizophrenia}
       </impress.row>
       
       <impress.row class="row-stack" data-x=${3 * (width + 128)} data-y=0>
+       	${bug}
        	${proof}
       </impress.row>
       
@@ -200,6 +201,11 @@ import { loop } from "./slides/loop.js";
 import { sustain } from "./slides/sustain.js";
 
 import { devil } from "./slides/devil.js";
+import { reincarnation } from "./slides/reincarnation.js";
+import { schizophrenia } from "./slides/schizophrenia.js";
+
+
+import { bug } from "./slides/bug.js";
 import { proof } from "./slides/proof.js";
 
 /*                                                                     */

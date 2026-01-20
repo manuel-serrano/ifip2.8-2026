@@ -1,10 +1,10 @@
 /*=====================================================================*/
-/*    serrano/diffusion/talk/oopsla25/listings.hss                     */
+/*    serrano/diffusion/talk/ifip2.8-2026/listings.hss                 */
 /*    -------------------------------------------------------------    */
 /*    Author      :  manuel serrano                                    */
 /*    Creation    :  Tue May 24 09:02:20 2022                          */
-/*    Last change :  Wed Sep 17 20:00:19 2025 (serrano)                */
-/*    Copyright   :  2022-25 manuel serrano                            */
+/*    Last change :  Tue Jan 20 07:40:14 2026 (serrano)                */
+/*    Copyright   :  2022-26 manuel serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Listing configuration                                            */
 /*=====================================================================*/
@@ -16,7 +16,7 @@
     font-size: var(--listingFontSize);
     font-family: CourierMono;
     width: 95%;
-    background: white;
+    background: var(--prog-background);
     text-align: left;
     margin-left: auto;
     margin-right: auto;
@@ -28,7 +28,7 @@
 }
 
 .fontifier-prog {
-    font-family: CourierMonoBold;
+    font-family: CourierMono;
 }
 
 .listings {
@@ -56,7 +56,7 @@ pre .fontifier-prog-reserved {
 pre.hiphop .fontifier-prog-reserved.hiphop {
     background-color: var(--greydark);
     color: white;
-    font-weight: bold;
+    font-family: CourierMonoBold;
     border-radius: 4px;
     padding-left: 0.1em;
     padding-right: 0.1em;
@@ -64,8 +64,6 @@ pre.hiphop .fontifier-prog-reserved.hiphop {
 
 pre.hiphop .fontifier-prog-reserved.module,
 pre.hiphop .fontifier-prog-reserved.loop,
-pre.hiphop .fontifier-prog-reserved.emit,
-pre.hiphop .fontifier-prog-reserved.yield,
 pre.hiphop .fontifier-prog-reserved.combine,
 pre.hiphop .fontifier-prog-reserved.inout,
 pre.hiphop .fontifier-prog-reserved.sustain,
@@ -73,10 +71,35 @@ pre.hiphop .fontifier-prog-reserved.fork,
 pre.hiphop .fontifier-prog-reserved.par,
 pre.hiphop .fontifier-prog-reserved.suspend,
 pre.hiphop .fontifier-prog-reserved.if,
-pre.hiphop .fontifier-prog-reserved.break,
+pre.hiphop .fontifier-prog-reserved.else,
+pre.hiphop .fontifier-prog-reserved.break {
+    color: black;
+    font-family: CourierMonoBold;
+}
+
+pre.hiphop .fontifier-prog-reserved.yield {
+    color: var(--red);
+    font-family: CourierMonoBold;
+}
+
+pre.hiphop .fontifier-prog-reserved.out,
+pre.hiphop .fontifier-prog-reserved.in,
+pre.hiphop .fontifier-prog-reserved.inout,
+pre.hiphop .fontifier-prog-reserved.emit,
 pre.hiphop .fontifier-prog-client.signal {
-    color: var(--greendark);
-    font-weight: bold;
+    color: var(--blueviolet);
+    font-family: CourierMonoBold;
+}
+
+pre.hiphop .delay {
+    color: var(--orangedark);
+    font-family: CourierMonoBold;
+}
+
+pre.hiphop .fontifier-prog-number,
+pre.hiphop .fontifier-prog-reserved.true {
+    color: var(--green);
+    font-family: CourierMonoBold;
 }
 
 pre.hiphop .fontifier-prog-reserved.const,
@@ -88,9 +111,4 @@ pre.hiphop .fontifier-prog-reserved.new {
 pre.hiphop .fontifier-prog-string,
 pre.hiphop .fontifier-prog-template {
     color: var(--red);
-}
-
-pre.hiphop .delay {
-    color: var(--greendark);
-    font-weight: bold;
 }

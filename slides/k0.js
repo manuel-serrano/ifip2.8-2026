@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Thu Jan 15 07:55:07 2026 (serrano)                */
+/*    Last change :  Tue Jan 20 08:44:07 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    K0                                                               */
@@ -14,7 +14,7 @@
 /*---------------------------------------------------------------------*/
 import * as impress from "@hop/hopimpress";
 import * as circuit from "@hop/hiphop/doc/circuit/circuit.mjs";
-import { S_TERM } from "./semantics.mjs";
+import { S_TERM } from "../semantics.mjs";
 import { svg } from "@hop/hiphop/doc/circuit/svg.mjs";
 export { k0 };
 

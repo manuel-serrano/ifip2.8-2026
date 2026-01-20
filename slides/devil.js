@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:24:34 2015                          */
-/*    Last change :  Fri Jan 16 11:36:37 2026 (serrano)                */
+/*    Last change :  Tue Jan 20 07:15:02 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    The devil inside loop                                            */
@@ -34,7 +34,7 @@ const devil = <impress.slide title="Devil inside loop">
 
   <text>
     <textPath href="#circle-path" startOffset="0%">
-      The <tspan id="devil-devil">Devil</tspan> inside <tspan id="devil-loop">Loop</tspan> >
+      the<tspan id="devil-devil">devil</tspan>inside<tspan id="devil-loop">loops</tspan>>
     </textPath>
   </text>
    </svg>
@@ -68,9 +68,9 @@ path {
 }
 
 text {
-   font-size: 40%;
+   font-size: 45%;
    fill: var(--background);
-   letter-spacing: 12px;
+   letter-spacing: 13px;
    transition: 1s;
    font-family: Kaffeesatz;
    font-weight: bold;
