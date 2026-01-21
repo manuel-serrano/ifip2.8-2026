@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Mar 19 07:14:05 2025                          */
-/*    Last change :  Tue Jan 20 17:08:47 2026 (serrano)                */
+/*    Last change :  Wed Jan 21 13:39:33 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Reincarnation                                                    */
@@ -27,7 +27,7 @@ const reincarnation = <impress.slide title="Reincarnation">
    
    <div class="scroll">
        <div class="codes">
-       <div class="terse">(!<V class="var emit" id="s"/>; <span class="yield">1</span>; <V class="var read" id="s"/>.<span class="pre">pre</span> ? !<V class="var emit" id="o"/>, 0\<V class="var signal" id="s"/>)*</div>
+       <div class="terse">(!<V class="var emit" id="s"/>; <span class="yield">1</span>; <V class="var read" id="s"/>.<span class="pre">pre</span> ? !<V class="var emit" id="o"/>, 0\<V class="var signal" id="s"/>)<span class="loop">*</span></div>
        <div class="code" step="1-2">
          <lstinputlisting language="hiphop" src="src/reincarnation.hh.mjs" linerange="1-15"/>
        </div>
@@ -45,13 +45,8 @@ const reincarnation = <impress.slide title="Reincarnation">
 /*    css ...                                                          */
 /*---------------------------------------------------------------------*/
 reincarnation.css = <style>
-.var.emit,
-.var.signal {
-  color: var(--blueviolet);
-}
-
-.yield {
-   color: var(--red);
+.loop {
+   color: var(--orange);
 }
 
 .pre {
