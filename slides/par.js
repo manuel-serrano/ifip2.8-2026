@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Fri Jan 16 14:00:09 2026 (serrano)                */
+/*    Last change :  Wed Jan 21 08:33:37 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Sequence                                                         */
@@ -21,7 +21,7 @@ export { par };
 /*    par ...                                                          */
 /*---------------------------------------------------------------------*/
 const par = <impress.slide title="Parallel">
-   <div class="circuit-title"><span class="mathfont">p</span><span class="mathfontplain">|</span><span class="mathfont">q</span></div>
+   <div class="circuit-title"><span class="mathfont">p</span><span class="mathfontplain par">|</span><span class="mathfont">q</span></div>
    <div class="svgcontainer">
    ${svg({}, circuit.par({ synchronizer: "orig", box: true }, "P", "Q"))}
    </div>
@@ -33,7 +33,11 @@ const par = <impress.slide title="Parallel">
 /*---------------------------------------------------------------------*/
 par.css = <style>
 div.svgcontainer {
-   width: 70%;
+   width: 62%;
+}
+
+.par {
+      color: var(--par-color);
 }
 
 svg .synchronizer {

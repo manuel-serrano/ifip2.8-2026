@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Tue Jan 20 08:20:07 2026 (serrano)                */
+/*    Last change :  Wed Jan 21 11:45:52 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    EMIT                                                             */
@@ -16,13 +16,14 @@ import * as impress from "@hop/hopimpress";
 import * as circuit from "@hop/hiphop/doc/circuit/circuit.mjs";
 import { S_EMIT } from "../semantics.mjs";
 import { svg } from "@hop/hiphop/doc/circuit/svg.mjs";
+import { V } from "../utils.mjs";
 export { emit };
 
 /*---------------------------------------------------------------------*/
 /*    emit ...                                                         */
 /*---------------------------------------------------------------------*/
 const emit = <impress.slide title="Emit">
-   <div class="circuit-title"><span class="mathvar">!<span class="mathfont">s</span></span></div>
+   <div class="terse">!<v class="var emit" id="s"/></div>
    <table>
      <tr>
        <td class="rule s_emit">
@@ -42,6 +43,13 @@ const emit = <impress.slide title="Emit">
 /*    css ...                                                          */
 /*---------------------------------------------------------------------*/
 emit.css = <style>
+.terse {
+   font-size: 70%;
+   margin-left: auto;
+   margin-right: auto;
+   text-align: center;
+}
+
 div.svgcontainer {
    width: 60%;
    transition: 1s all;

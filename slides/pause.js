@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Tue Jan 20 08:42:03 2026 (serrano)                */
+/*    Last change :  Wed Jan 21 08:27:39 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Pause                                                            */
@@ -34,7 +34,7 @@ const pause = <impress.slide title="Pause" onstep=~{pauseOnStep(event)}>
 	 }
       }
    </script>
-   <div class="circuit-title"><span class="mathvar">1</span></div>
+   <div class="terse"><span class="yield">1</span></div>
    <table>
      <tr>
        <td class="rule s_pause">
@@ -58,6 +58,13 @@ const pause = <impress.slide title="Pause" onstep=~{pauseOnStep(event)}>
 /*    css ...                                                          */
 /*---------------------------------------------------------------------*/
 pause.css = <style>
+.terse {
+   font-size: 70%;
+   margin-left: auto;
+   margin-right: auto;
+   text-align: center;
+}
+
 div.svgcontainer {
    width: 90%;
    transition: 1s all;
@@ -88,6 +95,14 @@ td.rule {
    opacity: 0;
 }
 
+svg * {
+   transition: 1s all;
+}
+
+svg .reg text.reg {
+   stroke-width: 1;
+}
+   
 [data-step="7"] .susp,
 [data-step="7"] .kill,
 [data-step="7"] .k2,
@@ -153,10 +168,11 @@ td.rule {
 [data-step="5"] svg .go path,
 [data-step="5"] svg .toreg path,
 [data-step="5"] svg .go_and_not_kill path,
-[data-step="5"] svg .k1 path,
-[data-step="5"] svg .reg text {
-   transition: 1s all;
+[data-step="5"] svg .k1 path {
    stroke-width: 2;
+   stroke: var(--s-rule-color);
+}
+[data-step="5"] svg .reg text {
    stroke: var(--s-rule-color);
 }
 [data-step="5"] svg circle.go {

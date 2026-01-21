@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:41:22 2015                          */
-/*    Last change :  Tue Jan 20 07:19:17 2026 (serrano)                */
+/*    Last change :  Wed Jan 21 11:01:29 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP2.8 presentation CSS                                         */
@@ -160,7 +160,7 @@ body [data-hss-tag="hopimpress-select"] {
 }
 
 /*---------------------------------------------------------------------*/
-/*    svg                                                              */
+/*    cicuits                                                          */
 /*---------------------------------------------------------------------*/
 div.svgcontainer {
    text-align: center;
@@ -177,6 +177,51 @@ svg.circuit {
    padding: 16px;
    background-color: white;
    border: 1px solid #ccc;
+}
+
+svg .circuit,
+svg .wire path,
+svg .assig path,
+svg .reg path,
+svg .logical path {
+    stroke: #333333;
+}
+
+svg .emit.wire path,
+svg circle.yield,
+svg .emit.assig path {
+    stroke: var(--emit-color);
+}
+svg circle.emit.branch {
+    fill: var(--emit-color);
+}
+
+svg .loop.wire path,
+svg .loop.assig path,
+svg .loop.logical path {
+    stroke: var(--loop-color);
+}
+
+svg .yield.wire path,
+svg .yield.assig path,
+svg .yield.reg path,
+svg circle.yield,
+svg .yield.logical path {
+    stroke: var(--yield-color);
+}
+svg circle.yield.branch {
+    fill: var(--yield-color);
+}
+
+svg .par.wire path,
+svg .par.assig path,
+svg .par.reg path,
+svg circle.par,
+svg .par.logical path {
+    stroke: var(--par-color);
+}
+svg circle.par.branch {
+    fill: var(--par-color);
 }
 
 /*---------------------------------------------------------------------*/
@@ -239,6 +284,23 @@ div.terse {
 
 div.terse .var {
     font-style: italic;
+}
+
+.terse .var.emit,
+.terse .var.signal {
+  color: var(--emit-color);
+}
+
+.terse .yield {
+   color: var(--yield-color);
+}
+
+.terse .loop {
+   color: var(--loop-color);
+}
+
+.terse .par {
+    color: var(--par-color);
 }
 
 /*---------------------------------------------------------------------*/

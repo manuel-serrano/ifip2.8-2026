@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Tue Jan 20 07:28:08 2026 (serrano)                */
+/*    Last change :  Wed Jan 21 11:23:13 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Sustain                                                          */
@@ -15,21 +15,22 @@
 import * as impress from "@hop/hopimpress";
 import * as circuit from "@hop/hiphop/doc/circuit/circuit.mjs";
 import { svg } from "@hop/hiphop/doc/circuit/svg.mjs";
+import { V } from "../utils.mjs";
 export { sustain };
 
 /*---------------------------------------------------------------------*/
 /*    s                                                                */
 /*---------------------------------------------------------------------*/
-const es = circuit.emit({ stroke: "var(--green)", class: "sustain-emit", box: true, x: 500, y: 200 });
-const sp = circuit.pause({ stroke: "var(--blueverydark)", class: "sustain-pause", box: true, x: es.x, y: es.ly + 70});
-const ss = circuit.seq({ stroke: "var(--red)", class: "sustain-seq", box: true, x: es.x - 250, y: es.y - 100}, es, sp);
-const sl = circuit.loop({ stroke: "var(--purpledark)", class: "sustain-loop", box: true, x: ss.x - 200, y: ss.y - 100}, ss);
+const es = circuit.emit({ stroke: "var(--blueviolet)", class: "sustain-emit", box: true, x: 500, y: 200 });
+const sp = circuit.pause({ stroke: "var(--red)", class: "sustain-pause", box: true, x: es.x, y: es.ly + 70});
+const ss = circuit.seq({ stroke: "var(--greydark)", class: "sustain-seq", box: true, x: es.x - 250, y: es.y - 100}, es, sp);
+const sl = circuit.loop({ stroke: "var(--orange)", class: "sustain-loop", box: true, x: ss.x - 200, y: ss.y - 100}, ss);
 
 /*---------------------------------------------------------------------*/
 /*    sustain ...                                                      */
 /*---------------------------------------------------------------------*/
-const sustain = <impress.slide title="Sequence">
-   <div class="circuit-title"><span class="L">(!<span class="mathfont">s</span>;1)*</span></div>
+const sustain = <impress.slide title="Sustain">
+   <div class="terse">(!<v class="var emit" id="s"/>;<span class="yield">1</span>)<span class="loop">*</span></div>
    <div class="svgcontainer">
       ${svg({}, sl)}
    </div>
@@ -42,6 +43,27 @@ const sustain = <impress.slide title="Sequence">
 sustain.css = <style>
 div.svgcontainer {
    width: 70%;
+}
+
+.terse {
+   font-size: 80%;
+   margin-left: auto;
+   margin-right: auto;
+   text-align: center;
+   margin-bottom: 1ex;
+}
+
+.var.emit,
+.var.signal {
+  color: var(--blueviolet);
+}
+
+.yield {
+   color: var(--red);
+}
+
+.loop {
+   color: var(--orange);
 }
 
 .L {
