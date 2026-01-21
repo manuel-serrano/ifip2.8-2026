@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 12:03:19 2024                          */
-/*    Last change :  Tue Jan 20 06:59:22 2026 (serrano)                */
+/*    Last change :  Wed Jan 21 12:04:44 2026 (serrano)                */
 /*    Copyright   :  2024-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP 2.8 presentation                                            */
@@ -55,15 +55,13 @@ service ifip(o) {
      <script type="importmap"> {
         "imports": {
            "@hop/hop": "${R.resolve('@hop/hop/client.mjs')}",
-           "@hop/hiphop": "${R.resolve('@hop/hiphop/hiphop-client.mjs')}",
-           "src/traffic.mjs": "${R.resolve('src/traffic.mjs')}"
+           "@hop/hiphop": "${R.resolve('@hop/hiphop/hiphop-client.mjs')}"
         }
      }
      </script>
 
      <script type="module">
         import { ReactiveMachine } from "@hop/hiphop";
-        import { mach } from "src/traffic.mjs";
         import { server } from "@hop/hop";
         window.mach = mach;
 
@@ -171,6 +169,7 @@ function slides(width, height) {
        	${devil}
        	${reincarnation}
        	${schizophrenia}
+       	${cure}
       </impress.row>
       
       <impress.row class="row-stack" data-x=${3 * (width + 128)} data-y=0>
@@ -203,6 +202,7 @@ import { sustain } from "./slides/sustain.js";
 import { devil } from "./slides/devil.js";
 import { reincarnation } from "./slides/reincarnation.js";
 import { schizophrenia } from "./slides/schizophrenia.js";
+import { cure } from "./slides/cure.js";
 
 
 import { bug } from "./slides/bug.js";
