@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 12:03:19 2024                          */
-/*    Last change :  Thu Jan 22 14:06:09 2026 (serrano)                */
+/*    Last change :  Mon Jan 26 08:06:20 2026 (serrano)                */
 /*    Copyright   :  2024-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP 2.8 presentation                                            */
@@ -109,15 +109,15 @@ service ifipslides(o) {
 	   "pdfjs.mjs": "${R.resolve('pdfjs-dist/legacy/build/pdf.mjs')}",
 	   "pdf.worker.mjs": "${R.resolve('pdfjs-dist/legacy/build/pdf.worker.mjs')}",
 	   
-	   "pdf-client.mjs": "${R.resolve('./pdf-client.mjs')}",
-	   "./rieg-2025.pdf": "${R.resolve('./pdf/rieg-2025.pdf')}"
+	   "pdf-client.mjs": "${R.resolve('./pdf-client.mjs')}"
         }
      }
      </script>
       
      <script type="module">
          import { init } from "pdf-client.mjs";
-         init("./rieg-2025.pdf");
+         init({"pdf/rieg-2025.pdf": ${R.resolve('./pdf/rieg-2025.pdf')}});
+         init({"pdf/book.pdf": ${R.resolve('./pdf/EsterelConstructiveBook.pdf')}});
      </script>
       
      ${slides(width, height)}
@@ -160,14 +160,16 @@ function slides(width, height) {
 
       <impress.row class="row-stack" data-x=0 data-y=0>
         ${title}
+        ${reactive}
         ${hiphop}
         ${terse}
+        ${constructive}
       </impress.row>
    
       <impress.row class="row-stack" data-x=${1 * (width + 128)} data-y=0>
         ${compilation}
         ${api}
-        ${k0}
+        ${nothing}
         ${emit}
         ${pause}
         ${seq}
@@ -187,6 +189,9 @@ function slides(width, height) {
       <impress.row class="row-stack" data-x=${3 * (width + 128)} data-y=0>
        	${bug}
        	${proof}
+       	${testing}
+       	${haystack}
+       	${error}
       </impress.row>
       
       <impress.row class="row-stack" data-x=${4 * (width + 128)} data-y=0>
@@ -198,13 +203,15 @@ function slides(width, height) {
 
 // chapter 1
 import { title } from "./slides/title.js";
+import { reactive } from "./slides/reactive.js";
 import { hiphop } from "./slides/hiphop.js";
 import { terse } from "./slides/terse.js";
+import { constructive } from "./slides/constructive.js";
 
 // chapter 2
 import { compilation } from "./slides/compilation.js";
 import { api } from "./slides/api.js";
-import { k0 } from "./slides/k0.js";
+import { nothing } from "./slides/nothing.js";
 import { emit } from "./slides/emit.js";
 import { pause } from "./slides/pause.js";
 import { seq } from "./slides/seq.js";
@@ -222,6 +229,9 @@ import { cure } from "./slides/cure.js";
 // chapter 4
 import { bug } from "./slides/bug.js";
 import { proof } from "./slides/proof.js";
+import { testing } from "./slides/testing.js";
+import { haystack } from "./slides/haystack.js";
+import { error } from "./slides/error.js";
 
 // conclusion
 /* import { conclusion } from "./slides/conclusion.js";                */

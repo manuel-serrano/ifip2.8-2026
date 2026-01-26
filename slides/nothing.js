@@ -1,12 +1,12 @@
 /*=====================================================================*/
-/*    serrano/diffusion/talk/ifip2.8-2026/slides/k0.js                 */
+/*    serrano/diffusion/talk/ifip2.8-2026/slides/nothing.js            */
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Tue Jan 20 13:02:08 2026 (serrano)                */
+/*    Last change :  Mon Jan 26 16:21:47 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
-/*    K0                                                               */
+/*    NOTHING                                                          */
 /*=====================================================================*/
 
 /*---------------------------------------------------------------------*/
@@ -16,12 +16,12 @@ import * as impress from "@hop/hopimpress";
 import * as circuit from "@hop/hiphop/doc/circuit/circuit.mjs";
 import { S_TERM } from "../semantics.mjs";
 import { svg } from "@hop/hiphop/doc/circuit/svg.mjs";
-export { k0 };
+export { nothing };
 
 /*---------------------------------------------------------------------*/
-/*    k0 ...                                                           */
+/*    nothing ...                                                      */
 /*---------------------------------------------------------------------*/
-const k0 = <impress.slide title="K0">
+const nothing = <impress.slide title="Nothing">
    <div class="circuit-title"><span class="mathvar">0</span></div>
    <table>
      <tr>
@@ -41,7 +41,7 @@ const k0 = <impress.slide title="K0">
 /*---------------------------------------------------------------------*/
 /*    css ...                                                          */
 /*---------------------------------------------------------------------*/
-k0.css = <style>
+nothing.css = <style>
 div.svgcontainer {
    width: 60%;
    transition: 1s all;

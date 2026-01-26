@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:41:22 2015                          */
-/*    Last change :  Wed Jan 21 12:25:01 2026 (serrano)                */
+/*    Last change :  Mon Jan 26 10:34:55 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP2.8 presentation CSS                                         */
@@ -125,11 +125,13 @@ ul.center {
 ul.center li::before {
     content: ">";
     color: var(--red);
+    margin-right: 0.2em;
 }
 
 ul.center li::after {
     content: "<";
     color: var(--red);
+    margin-left: 0.2em;
 }
 
 /*---------------------------------------------------------------------*/
@@ -146,6 +148,17 @@ ul.center li::after {
 /*---------------------------------------------------------------------*/
 body [data-hss-tag="hopimpress-select"] {
     font-size: 150%;
+}
+
+/*---------------------------------------------------------------------*/
+/*    footnote                                                         */
+/*---------------------------------------------------------------------*/
+.footnote {
+    position: absolute;
+    bottom: 1ex;
+    font-size: 50%;
+    right: 1em;
+    color: var(--greydark);
 }
 
 /*---------------------------------------------------------------------*/
@@ -245,6 +258,12 @@ svg circle.par.branch {
     font-size: 80%;
 }
 
+[data-hss-tag="hopimpress-slide"] math mo.emptyset {
+    display: inline-block;
+    transform: scaleX(0.8);
+    font-size: 80%;
+}
+
 [data-hss-tag="hopimpress-slide"] math mtext.mi {
     font-style: italic;
 }
@@ -311,3 +330,4 @@ td.after {
   50%  { opacity: 0; }
   100% { opacity: 1; }
 }
+

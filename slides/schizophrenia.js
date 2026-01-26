@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Mar 19 07:14:05 2025                          */
-/*    Last change :  Wed Jan 21 13:40:10 2026 (serrano)                */
+/*    Last change :  Mon Jan 26 10:55:35 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Schizophrenia                                                    */
@@ -59,6 +59,7 @@ const schizophrenia = <impress.slide title="Schizophrenia">
        </div>
    
        <div class="code" step="4-9">
+         <div class="terse terse2">(<span class="schizo" step="1-9">0 | </span><span class="yield">1</span><span class="schizo" step="1-6"></span>)<span class="loop">*</span></div>
           <div class="svgcontainer">
              ${svg({}, zl2)}
           </div>
@@ -89,6 +90,10 @@ div.svgcontainer {
    margin-left: auto;
    margin-right: auto;
    text-align: center;
+}
+
+.terse2 {
+   margin-bottom: 1ex;
 }
 
 span.schizo {
@@ -135,7 +140,7 @@ pre.hiphop .fontifier-prog-reserved.fork + * + .fontifier-prog-operator {
 }
 
 [data-step="3"] .codes {
-   top: -10ex;      
+   top: -11ex;      
 }
   
 [data-step="9"] .codes,
@@ -144,7 +149,7 @@ pre.hiphop .fontifier-prog-reserved.fork + * + .fontifier-prog-operator {
 [data-step="6"] .codes,
 [data-step="5"] .codes,
 [data-step="4"] .codes {
-   top: -23ex;      
+   top: -24ex;      
 }
   
 [data-step="9"] .susp,

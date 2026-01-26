@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Jan 14 08:49:10 2026                          */
-/*    Last change :  Thu Jan 22 19:59:35 2026 (serrano)                */
+/*    Last change :  Mon Jan 26 16:25:25 2026 (serrano)                */
 /*    Copyright   :  2026 Manuel Serrano                               */
 /*    -------------------------------------------------------------    */
 /*    Semantics rules                                                  */
@@ -32,9 +32,79 @@ function HAT(attrs, n) {
 }
 
 /*---------------------------------------------------------------------*/
+/*    EMPTY ...                                                        */
+/*---------------------------------------------------------------------*/
+function EMPTY(attrs, n) {
+   return <mo class="emptyset">&#x2205;</mo>
+}
+
+/*---------------------------------------------------------------------*/
 /*    S_TERM ...                                                       */
 /*---------------------------------------------------------------------*/
 function S_TERM(attrs) {
+   return <table class="semantics-rule s_term">
+      <tr>
+        <td class="before">
+          <math><mit>k</mit></math>
+        </td>
+        <td class="transition">
+          <math>
+            <math:mstyle displaystyle="true">
+              <math:mtable columnalign="center">
+                <math:mtr>
+                  <math:mtd colspan="3">
+                    <mit class="mi k">k</mit><mo>&#x2260;</mo><mn>1</mn>
+                  </math:mtd>
+                </math:mtr>
+                <math:mtr>
+                  <math:mtd colspan="3">
+                    <mo>____</mo>
+                  </math:mtd>
+                </math:mtr>
+                <math:mtr>
+                  <math:mtd>
+                    <mit class="mi k">k</mit>
+                  </math:mtd>
+                  <math:mtd>
+                    <math:mtable columalign="center">
+                      <math:mtr>
+                        <math:mtd>
+                           <empty/>,<mit class="mi k">k</mit>
+                        </math:mtd>
+                      </math:mtr>
+                      <math:mtr>
+                        <math:mtd>
+                           <empty/>,<mit>E</mit>
+                        </math:mtd>
+                      </math:mtr>
+                    </math:mtable>
+                  </math:mtd> 
+                  <math:mtr>
+                    <math:mtd>
+                      <mo stretchy="true">&#x27F6;</mo>
+                    </math:mtd>
+
+		  </math:mtd>
+                  <math:mtd>
+                    <mit class="mi k">k</mit>
+                  </math:mtd>
+                </math:mtr>
+              </math:mtable>
+            </math:mstyle>
+          </math>
+        </td>
+      <td class="before">
+        <math><mit>k</mit></math>
+      </td>
+      <td class="mathfont name">(s-term)</td>
+    </tr>
+  </table>;
+}
+
+/*---------------------------------------------------------------------*/
+/*    S_TERM ...                                                       */
+/*---------------------------------------------------------------------*/
+function S_TERM_OLD(attrs) {
    return <table class="semantics-rule s_term">
       <tr>
         <td class="before">
@@ -52,7 +122,7 @@ function S_TERM(attrs) {
                 <math:mtable columnalign="center">
                   <math:mtr>
                     <math:mtd>
-		      <mo>&#x2205;</mo>,<mit class="mi k">k</mit>
+		      <empty/>,<mit class="mi k">k</mit>
 		    </math:mtd>
                   </math:mtr>
                   <math:mtr>
