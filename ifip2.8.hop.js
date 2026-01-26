@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 12:03:19 2024                          */
-/*    Last change :  Wed Jan 21 12:04:44 2026 (serrano)                */
+/*    Last change :  Thu Jan 22 14:06:09 2026 (serrano)                */
 /*    Copyright   :  2024-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP 2.8 presentation                                            */
@@ -105,11 +105,21 @@ service ifipslides(o) {
      <script type="importmap"> {
         "imports": {
            "@hop/hop": "${R.resolve('@hop/hop/client.mjs')}",
-           "@hop/hiphop": "${R.resolve('@hop/hiphop/hiphop-client.mjs')}"
+           "@hop/hiphop": "${R.resolve('@hop/hiphop/hiphop-client.mjs')}",
+	   "pdfjs.mjs": "${R.resolve('pdfjs-dist/legacy/build/pdf.mjs')}",
+	   "pdf.worker.mjs": "${R.resolve('pdfjs-dist/legacy/build/pdf.worker.mjs')}",
+	   
+	   "pdf-client.mjs": "${R.resolve('./pdf-client.mjs')}",
+	   "./rieg-2025.pdf": "${R.resolve('./pdf/rieg-2025.pdf')}"
         }
      }
      </script>
-
+      
+     <script type="module">
+         import { init } from "pdf-client.mjs";
+         init("./rieg-2025.pdf");
+     </script>
+      
      ${slides(width, height)}
      
    </html>
@@ -150,6 +160,7 @@ function slides(width, height) {
 
       <impress.row class="row-stack" data-x=0 data-y=0>
         ${title}
+        ${hiphop}
         ${terse}
       </impress.row>
    
@@ -163,6 +174,7 @@ function slides(width, height) {
         ${par}
         ${loop}
         ${sustain}
+        ${prog}
       </impress.row>
 
       <impress.row class="row-stack" data-x=${2 * (width + 128)} data-y=0>
@@ -186,9 +198,10 @@ function slides(width, height) {
 
 // chapter 1
 import { title } from "./slides/title.js";
-
+import { hiphop } from "./slides/hiphop.js";
 import { terse } from "./slides/terse.js";
 
+// chapter 2
 import { compilation } from "./slides/compilation.js";
 import { api } from "./slides/api.js";
 import { k0 } from "./slides/k0.js";
@@ -198,38 +211,18 @@ import { seq } from "./slides/seq.js";
 import { par } from "./slides/par.js";
 import { loop } from "./slides/loop.js";
 import { sustain } from "./slides/sustain.js";
+import { prog } from "./slides/prog.js";
 
+// chapter 3
 import { devil } from "./slides/devil.js";
 import { reincarnation } from "./slides/reincarnation.js";
 import { schizophrenia } from "./slides/schizophrenia.js";
 import { cure } from "./slides/cure.js";
 
-
+// chapter 4
 import { bug } from "./slides/bug.js";
 import { proof } from "./slides/proof.js";
 
-/*                                                                     */
-/*                                                                     */
-/*                                                                     */
-/*                                                                     */
-/* import { c } from "./slides/c.js";                                  */
-/* import { fixnum } from "./slides/fixnum.js";                        */
-/* import { tagging } from "./slides/tagging.js";                      */
-/*                                                                     */
-/* // chapter 2                                                        */
-/* import { flonum } from "./slides/flonum.js";                        */
-/* import { nan } from "./slides/nan.js";                              */
-/* import { nun } from "./slides/nun.js";                              */
-/*                                                                     */
-/* // chapter 3                                                        */
-/* import { fst } from "./slides/fst.js";                              */
-/* import { fl } from "./slides/fl.js";                                */
-/* import { flc } from "./slides/flc.js";                              */
-/* import { lowb } from "./slides/lowb.js";                            */
-/* import { highb } from "./slides/highb.js";                          */
-/* import { fstimpl } from "./slides/fstimpl.js";                      */
-/* import { perf } from "./slides/perf.js";                            */
-/*                                                                     */
 // conclusion
 /* import { conclusion } from "./slides/conclusion.js";                */
 import { calibration } from "./slides/calibration.js";

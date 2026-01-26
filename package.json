@@ -7,10 +7,11 @@
    "directory": "talk",
    "comment": "IFIP2.8 presentation",
    "dependencies": {
-      "@hop/hop": "https://www-sop.inria.fr/members/Manuel.Serrano/software/npmx/hop.tgz",
       "@hop/fontifier": "https://www-sop.inria.fr/members/Manuel.Serrano/software/npmx/fontifier.tgz",
+      "@hop/hiphop": "https://www-sop.inria.fr/members/Manuel.Serrano/software/npmx/hiphop-unstable.tgz",
+      "@hop/hop": "https://www-sop.inria.fr/members/Manuel.Serrano/software/npmx/hop.tgz",
       "@hop/hopimpress": "https://www-sop.inria.fr/members/Manuel.Serrano/software/npmx/hopimpress.tgz",
-      "@hop/hiphop": "https://www-sop.inria.fr/members/Manuel.Serrano/software/npmx/hiphop-unstable.tgz"
+      "pdfjs-dist": "^5.4.530"
    },
    "scripts": {
       "build": "node_modules/@hop/hopc/bin/hopc.mjs -o ifip2.8.mjs ifip2.8.hop.js",
