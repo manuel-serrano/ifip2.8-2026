@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Wed Jan 21 11:23:13 2026 (serrano)                */
+/*    Last change :  Tue Jan 27 09:10:19 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Sustain                                                          */
@@ -34,7 +34,7 @@ const sustain = <impress.slide title="Sustain">
    <div class="svgcontainer">
       ${svg({}, sl)}
    </div>
-   <span step="0-4"/>
+   <span step="0-5"/>
 </impress.slide>
    
 /*---------------------------------------------------------------------*/
@@ -74,20 +74,30 @@ div.svgcontainer {
    transition: 1s all;
 }
 
+[data-step="0"] .sustain-seq,
+[data-step="0"] .sustain-loop {
+   transition: 0;
+}
+
+[data-step="3"] .sustain-loop,
+[data-step="2"] .sustain-seq,
 [data-step="2"] .sustain-loop,
+[data-step="2"] .sustain-seq,
 [data-step="1"] .sustain-loop,
 [data-step="1"] .sustain-seq,
+[data-step="1"] .sustain-pause,
+[data-step="0"] .sustain-emit,
 [data-step="0"] .sustain-pause,
 [data-step="0"] .sustain-seq,
 [data-step="0"] .sustain-loop {
    opacity: 0;
 }
 
-[data-step="4"] .box,
-[data-step="4"] .wire,
-[data-step="4"] .label,
-[data-step="4"] .dot,
-[data-step="4"] .assig {
+[data-step="5"] .box,
+[data-step="5"] .wire,
+[data-step="5"] .label,
+[data-step="5"] .dot,
+[data-step="5"] .assig {
    opacity: 0;
 }   
 </style>;

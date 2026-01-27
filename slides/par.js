@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Wed Jan 21 08:33:37 2026 (serrano)                */
+/*    Last change :  Tue Jan 27 09:04:52 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Sequence                                                         */
@@ -33,11 +33,11 @@ const par = <impress.slide title="Parallel">
 /*---------------------------------------------------------------------*/
 par.css = <style>
 div.svgcontainer {
-   width: 62%;
+   width: 65%;
 }
 
 .par {
-      color: var(--par-color);
+   color: var(--par-color);
 }
 
 svg .synchronizer {
@@ -63,5 +63,6 @@ svg * {
 [data-step="0"] circle.sync,
 [data-step="0"] g.sync {
    opacity: 0;
+   transition: 0;
 }
 </style>;

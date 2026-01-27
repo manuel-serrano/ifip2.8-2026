@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Wed Jan 21 08:27:39 2026 (serrano)                */
+/*    Last change :  Tue Jan 27 08:42:26 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Pause                                                            */
@@ -91,8 +91,10 @@ td.rule {
    border: 4px solid transparent;
 }
 
+[data-step="0"] svg *:not(.reg),
 [data-step="1"] svg *:not(.reg) {
    opacity: 0;
+   transition: 0;
 }
 
 svg * {
@@ -142,6 +144,7 @@ svg .reg text.reg {
 [data-step="5"] .s_pause .name,
 [data-step="5"] .s_pause .k {
    color: var(--s-rule-color);
+   stroke-width: 2px;
 }
 
 [data-step="4"] td.s_pause,
@@ -158,7 +161,7 @@ svg .reg text.reg {
 [data-step="4"] svg .go_and_not_kill path,
 [data-step="4"] svg .k1 path {
    transition: 1s all;
-   stroke-width: 2;
+   stroke-width: var(--active-stroke-width);
    stroke: var(--s-rule-color);
 }
 [data-step="4"] svg circle.go {
@@ -169,7 +172,7 @@ svg .reg text.reg {
 [data-step="5"] svg .toreg path,
 [data-step="5"] svg .go_and_not_kill path,
 [data-step="5"] svg .k1 path {
-   stroke-width: 2;
+   stroke-width: var(--active-stroke-width);
    stroke: var(--s-rule-color);
 }
 [data-step="5"] svg .reg text {
@@ -215,7 +218,7 @@ svg .reg text.reg {
 [data-step="7"] svg .reg.wire path,
 [data-step="7"] svg .sel.wire path {
    transition: 1s all;
-   stroke-width: 2;
+   stroke-width: var(--active-stroke-width);
    stroke: var(--r-rule-color);
 }
 

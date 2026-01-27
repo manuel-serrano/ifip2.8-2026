@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Wed Jan 14 13:48:08 2026 (serrano)                */
+/*    Last change :  Tue Jan 27 09:07:59 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Loop                                                             */
@@ -21,7 +21,7 @@ export { loop };
 /*    loop ...                                                         */
 /*---------------------------------------------------------------------*/
 const loop = <impress.slide title="Loop">
-   <div class="circuit-title"><span class="mathfont">p*</span></div>
+   <div class="circuit-title"><div class="terse"><span class="mathfont">p<span class="loop">*</span></span></div></div>
    <div class="svgcontainer">
       ${svg({}, circuit.loop({ box: true }, "P", "Q"))}
    </div>
@@ -32,6 +32,6 @@ const loop = <impress.slide title="Loop">
 /*---------------------------------------------------------------------*/
 loop.css = <style>
 div.svgcontainer {
-   width: 45%;
+   width: 50%;
 }
 </style>;

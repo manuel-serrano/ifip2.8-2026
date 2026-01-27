@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Jan 14 08:49:10 2026                          */
-/*    Last change :  Mon Jan 26 16:25:25 2026 (serrano)                */
+/*    Last change :  Tue Jan 27 07:50:58 2026 (serrano)                */
 /*    Copyright   :  2026 Manuel Serrano                               */
 /*    -------------------------------------------------------------    */
 /*    Semantics rules                                                  */
@@ -39,111 +39,76 @@ function EMPTY(attrs, n) {
 }
 
 /*---------------------------------------------------------------------*/
-/*    S_TERM ...                                                       */
+/*    RULE ...                                                         */
 /*---------------------------------------------------------------------*/
-function S_TERM(attrs) {
-   return <table class="semantics-rule s_term">
-      <tr>
-        <td class="before">
-          <math><mit>k</mit></math>
-        </td>
-        <td class="transition">
-          <math>
-            <math:mstyle displaystyle="true">
-              <math:mtable columnalign="center">
-                <math:mtr>
-                  <math:mtd colspan="3">
-                    <mit class="mi k">k</mit><mo>&#x2260;</mo><mn>1</mn>
-                  </math:mtd>
-                </math:mtr>
-                <math:mtr>
-                  <math:mtd colspan="3">
-                    <mo>____</mo>
-                  </math:mtd>
-                </math:mtr>
-                <math:mtr>
-                  <math:mtd>
-                    <mit class="mi k">k</mit>
-                  </math:mtd>
-                  <math:mtd>
-                    <math:mtable columalign="center">
-                      <math:mtr>
-                        <math:mtd>
-                           <empty/>,<mit class="mi k">k</mit>
-                        </math:mtd>
-                      </math:mtr>
-                      <math:mtr>
-                        <math:mtd>
-                           <empty/>,<mit>E</mit>
-                        </math:mtd>
-                      </math:mtr>
-                    </math:mtable>
-                  </math:mtd> 
-                  <math:mtr>
-                    <math:mtd>
-                      <mo stretchy="true">&#x27F6;</mo>
-                    </math:mtd>
+function RULE(attrs ,...nodes) {
+   const [body] = nodes.filter(x => typeof x !== "string");
+   return <table class=${`semantics-rule ${attrs.name} ${attrs.class ?? ""}`}>
+      <tr> <td>${body}</td> <td class="name">(${attrs.name})</td> </tr>
+    </table>;
+}
 
-		  </math:mtd>
-                  <math:mtd>
-                    <mit class="mi k">k</mit>
-                  </math:mtd>
-                </math:mtr>
-              </math:mtable>
-            </math:mstyle>
-          </math>
-        </td>
-      <td class="before">
-        <math><mit>k</mit></math>
-      </td>
-      <td class="mathfont name">(s-term)</td>
-    </tr>
-  </table>;
+/*---------------------------------------------------------------------*/
+/*    TRANSITION...                                                    */
+/*---------------------------------------------------------------------*/
+function TRANSITION(attrs, ...nodes) {
+   const [before, arrow, after] = nodes.filter(x => typeof x !== "string");
+   return <math:mtable class="semantics-transition">
+      <math:mtr>
+      <math:mtd class="before">${before}</math:mtd>
+      <math:mtd class="arrow">${arrow}</math:mtd>
+      <math:mtd class="after">${after}</math:mtd>
+      </math:mtr>
+      </math:mtable>;
+}
+
+/*---------------------------------------------------------------------*/
+/*    ARROW ...                                                        */
+/*---------------------------------------------------------------------*/
+function ARROW(attrs, ...nodes) {
+   const [above, below] = nodes.filter(x => typeof x !== "string");
+   return <math>
+      <math:mstyle displaystyle="true">
+        <math:mtable columnalign="center">
+          <math:mtr>${above}</math:mtr>
+          <math:mtr>
+            <math:mtd>
+              <mo stretchy="true">&#x27F6;</mo>
+            </math:mtd>
+          </math:mtr>
+          <math:mtr>${below}</math:mtr>
+        </math:mtable>
+     </math:mstyle>
+   </math>;
 }
 
 /*---------------------------------------------------------------------*/
 /*    S_TERM ...                                                       */
 /*---------------------------------------------------------------------*/
-function S_TERM_OLD(attrs) {
-   return <table class="semantics-rule s_term">
-      <tr>
-        <td class="before">
-          <math><mit>k</mit></math>
-        </td>
-        <td class="transition">
-          <math>
-            <math:mstyle displaystyle="true">
-              <math:mfrac linethickness="4px">>
-                <math:mrow>
-		  <math:mspace width="0.5em"/>
-		  <mit class="mi k">k</mit><mo>&#x2260;</mo><mn>1</mn>
-		  <math:mspace width="0.5em"/>
-		</math:mrow>
-                <math:mtable columnalign="center">
-                  <math:mtr>
-                    <math:mtd>
-		      <empty/>,<mit class="mi k">k</mit>
-		    </math:mtd>
-                  </math:mtr>
-                  <math:mtr>
-                    <math:mtd>
-                      <mo stretchy="true">&#x27F6;</mo>
-                    </math:mtd>
-                  </math:mtr>
-                  <math:mtr>
-                    <math:mtd><mit>E</mit></math:mtd>
-                  </math:mtr>
-                </math:mtable>
-              </math:mfrac>
-            </math:mstyle>
-          </math>
-        </td>
-      <td class="before">
-        <math><mit>k</mit></math>
-      </td>
-      <td class="mathfont name">(s-term)</td>
-    </tr>
-  </table>;
+function S_TERM(attrs) {
+   return <rule name="s-term" class="semantics-premise">
+      <math>
+        <math:mstyle displaystyle="true">
+          <math:mfrac linethickness="4px">>
+            <math:mrow>
+              <math:mspace width="0.5em"/>
+              <mit class="mi k">k</mit><mo>&#x2260;</mo><mn>1</mn>
+              <math:mspace width="0.5em"/>
+            </math:mrow>
+            <math:mrow>
+              <transition>
+                <math><mit class="mi k">k</mit></math>
+                <arrow>
+                  <math:mtd><empty/>,<mit class="mi k">k</mit></math:mtd>
+                  <math:mtd><mit>E</mit></math:mtd>
+                </arrow>
+                <math><mit class="mi k">k</mit></math>
+              </transition>
+            </math:mrow>
+          </math:mfrac>
+        </math:mstyle>
+      </math>
+   </rule>;
 }
 
 /*---------------------------------------------------------------------*/
@@ -159,7 +124,7 @@ function S_PAUSE(attrs) {
           <math>
             <math:mtable columnalign="center">
               <math:mtr>
-                <math:mtd> <mo>&#x2205;</mo>,<mn class="k">1</mn></math:mtd>
+                <math:mtd> <empty/>,<mn class="k">1</mn></math:mtd>
               </math:mtr>
               <math:mtr>
                 <math:mtd>
@@ -193,7 +158,7 @@ function R_PAUSE(attrs) {
           <math>
             <math:mtable columnalign="center">
               <math:mtr>
-                <math:mtd> <mo>&#x2205;</mo>,<mn class="k">0</mn></math:mtd>
+                <math:mtd> <empty/>,<mn class="k">0</mn></math:mtd>
               </math:mtr>
               <math:mtr>
                 <math:mtd>

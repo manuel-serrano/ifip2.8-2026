@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Wed Jan 14 13:34:26 2026 (serrano)                */
+/*    Last change :  Tue Jan 27 09:03:06 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Sequence                                                         */
@@ -25,6 +25,7 @@ const seq = <impress.slide title="Sequence">
    <div class="svgcontainer">
       ${svg({}, circuit.seq({ box: true }, "P", "Q"))}
    </div>
+   <span step="1"/>
 </impress.slide>
    
 /*---------------------------------------------------------------------*/
@@ -33,5 +34,11 @@ const seq = <impress.slide title="Sequence">
 seq.css = <style>
 div.svgcontainer {
    width: 45%;
+}
+
+[data-step="1"] svg .k0-to-go path {
+   transition: 1s all;
+   stroke-width: var(--active-stroke-width);
+
 }
 </style>;

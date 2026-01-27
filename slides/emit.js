@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Wed Jan 21 11:45:52 2026 (serrano)                */
+/*    Last change :  Tue Jan 27 08:46:06 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    EMIT                                                             */
@@ -89,7 +89,7 @@ td.rule {
 [data-step="2"] svg .s path,
 [data-step="2"] svg .k0 path {
    transition: 1s all;
-   stroke-width: 2;
+   stroke-width: var(--active-stroke-width);
    stroke: var(--s-rule-color);
 }
 

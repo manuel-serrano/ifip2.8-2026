@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:41:22 2015                          */
-/*    Last change :  Mon Jan 26 10:34:55 2026 (serrano)                */
+/*    Last change :  Tue Jan 27 08:16:43 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP2.8 presentation CSS                                         */
@@ -200,6 +200,7 @@ svg .logical path {
     stroke: #333333;
 }
 
+svg .emit.box path.circuit,
 svg .emit.wire path,
 svg circle.yield,
 svg .emit.assig path {
@@ -209,12 +210,14 @@ svg circle.emit.branch {
     fill: var(--emit-color);
 }
 
+svg .loop.box path.circuit,
 svg .loop.wire path,
 svg .loop.assig path,
 svg .loop.logical path {
     stroke: var(--loop-color);
 }
 
+svg .yield.box path.circuit,
 svg .yield.wire path,
 svg .yield.assig path,
 svg .yield.reg path,
@@ -226,6 +229,19 @@ svg circle.yield.branch {
     fill: var(--yield-color);
 }
 
+svg .seq.box path.circuit,
+svg .seq.wire path,
+svg .seq.assig path,
+svg .seq.reg path,
+svg circle.seq,
+svg .seq.logical path {
+    stroke: var(--seq-color);
+}
+svg circle.seq.branch {
+    fill: var(--seq-color);
+}
+
+svg .par.box path.circuit,
 svg .par.wire path,
 svg .par.assig path,
 svg .par.reg path,
@@ -235,6 +251,18 @@ svg .par.logical path {
 }
 svg circle.par.branch {
     fill: var(--par-color);
+}
+
+svg .prog.box path.circuit,
+svg .prog.wire path,
+svg .prog.assig path,
+svg .prog.reg path,
+svg circle.prog,
+svg .prog.logical path {
+    stroke: var(--prog-color);
+}
+svg circle.prog.branch {
+    fill: var(--prog-color);
 }
 
 /*---------------------------------------------------------------------*/
@@ -279,8 +307,20 @@ svg circle.par.branch {
     
 [data-hss-tag="hopimpress-slide"] .semantics-rule .name {
     font-size: 90%;
+    font-family: "Latin Modern Roman";
+    font-style: italic;
     padding-left: 1em;
 }
+
+[data-hss-tag="hopimpress-slide"] .semantics-rule td {
+    text-align: center;
+}
+
+[data-hss-tag="hopimpress-slide"] .semantics-rule.semantics-premise td {
+    text-align: center;
+    vertical-align: top;
+}
+
 
 /*---------------------------------------------------------------------*/
 /*    semantics                                                        */
