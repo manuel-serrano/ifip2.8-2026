@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:24:34 2015                          */
-/*    Last change :  Mon Jan 26 10:49:31 2026 (serrano)                */
+/*    Last change :  Tue Jan 27 09:52:04 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    The cure inside loop                                             */
@@ -24,10 +24,10 @@ export { testing };
 /*    testing ...                                                      */
 /*---------------------------------------------------------------------*/
 const testing = <impress.slide title="Testing">
-   <div class="title">Implementation</div>
+   <div class="title">Implementation(<span class="important">s</span>)</div>
    
    <ul class="center">
-     <li step="1-">2 HipHop compilers (loop unrolling, reincarnation)</li>
+     <li step="1-">2 HipHop compilers <span class="paren">(loop unrolling, reincarnation)</span></li>
      <li step="2-">QuickCheck-like for HipHop<sup>*</sup></li>
      <li step="3-">testing 5 systems</li>
    </ul>
@@ -40,6 +40,10 @@ const testing = <impress.slide title="Testing">
 testing.css = <style>
 .title {
    margin-bottom: 2ex;
+}
+
+.paren {
+   color: var(--grey);
 }
 
 li {

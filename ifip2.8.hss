@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:41:22 2015                          */
-/*    Last change :  Tue Jan 27 08:16:43 2026 (serrano)                */
+/*    Last change :  Tue Jan 27 09:48:16 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP2.8 presentation CSS                                         */
@@ -159,6 +159,22 @@ body [data-hss-tag="hopimpress-select"] {
     font-size: 50%;
     right: 1em;
     color: var(--greydark);
+}
+
+/*---------------------------------------------------------------------*/
+/*    citation ...                                                     */
+/*---------------------------------------------------------------------*/
+span.citation {
+    color: var(--grey);
+    font-size: 95%;
+}
+
+span.citation:before {
+    content: "[";
+}
+
+span.citation:after {
+    content: "]";
 }
 
 /*---------------------------------------------------------------------*/

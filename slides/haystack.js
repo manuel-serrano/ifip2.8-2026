@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Mar 19 07:14:05 2025                          */
-/*    Last change :  Mon Jan 26 14:39:14 2026 (serrano)                */
+/*    Last change :  Tue Jan 27 09:56:02 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Haystack                                                         */
@@ -23,14 +23,16 @@ export { haystack };
 /*---------------------------------------------------------------------*/
 /*    z                                                                */
 /*---------------------------------------------------------------------*/
-const zn2 = circuit.kn({ stroke: "var(--greydark)", class: "svg-bold nothing", box: true, x: 500, y: 200});
+const zn2 = circuit.kn({ stroke: "var(--greydark)", class: "svg-bold nothing", box: true, x: 800, y: 200});
 const zy2 = circuit.pause({ stroke: "var(--red)", class: "svg-bold pause", box: true, x: zn2.x, y: zn2.ly + 100});
 
 const zp2 = circuit.par({ stroke: "var(--blueverydark)", class: "svg-bold par", box: true, x: zn2.x - 200, y: zn2.y - 100}, zn2, zy2);
 const zl2 = circuit.loop({ stroke: "var(--orange)", class: "svg-bold loop", box: true, x: zp2.x - 300, y: zp2.y - 100}, zp2);
+const pr2 = circuit.prog({ stroke: "var(--orange)", class: "svg-bold loop", box: true, x: zl2.x - 300, y: zl2.y - 100}, zl2);
 
 const zp3 = circuit.par({ stroke: "var(--blueverydark)", synchronizer: "new", class: "svg-bold par", box: true, x: zn2.x - 200, y: zn2.y - 100}, zn2, zy2);
 const zl3 = circuit.loop({ stroke: "var(--orange)", class: "svg-bold loop", box: true, x: zp3.x - 300, y: zp3.y - 100}, zp3);
+const pr3 = circuit.prog({ stroke: "var(--orange)", class: "svg-bold loop", box: true, x: zl3.x - 300, y: zl3.y - 100}, zl3);
 
 /*---------------------------------------------------------------------*/
 /*    haystack ...                                                     */
@@ -39,8 +41,8 @@ const haystack = <impress.slide title="Haystack">
    <div class="code">
      <div class="terse">(<span class="schizo">0 | </span><span class="yield">1</span><span class="schizo"></span>)<span class="loop">*</span></div>
      <div class="svgcontainer">
-       <div class="svg" step="1-2">${svg({}, zl2)}</div>
-       <div class="svg" step="3-4">${svg({}, zl3)}</div>
+       <div class="svg" step="1-2">${svg({}, pr2)}</div>
+       <div class="svg" step="3-4">${svg({}, pr3)}</div>
      </div>
    </div>
 
@@ -53,7 +55,7 @@ const haystack = <impress.slide title="Haystack">
 /*---------------------------------------------------------------------*/
 haystack.css = <style>
 div.svgcontainer {
-   width: 80%;
+   width: 90%;
    position: relative;
 }
 
@@ -110,13 +112,13 @@ svg * {
 [data-step="2"] {
    transition: 1s all;
    transform-origin: center center;
-   transform: scale(1.5) translate(-50px, -100px);
+   transform: scale(2) translate(-50px, -50px);
 }
 
 [data-step="4"] {
    transition: 1s all;
    transform-origin: center center;
-   transform: scale(1.2) translate(-20px, -80px);
+   transform: scale(1);
 }
 
 [data-step="3"] svg .wire *,
@@ -161,14 +163,19 @@ svg * {
    opacity: 1;
 }
 
-[data-step="4"] svg .loop.go.k0 path {
+[data-step="4"] svg .loop.go.k0 path,
+[data-step="4"] svg .globalsel.sel path {
    stroke-width: 8px;
    opacity: 1;
 }
 
+svg .box path.circuit {
+   opacity: 0.4;
+}
+
 .footnote {
-   bottom: 4.5ex;
-   right: 8em;
+   bottom: 12ex;
+   right: 11.5em;
    font-size: 30%;
 }
 </style>

@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:24:34 2015                          */
-/*    Last change :  Mon Jan 26 10:33:38 2026 (serrano)                */
+/*    Last change :  Tue Jan 27 09:46:22 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    The cure inside loop                                             */
@@ -27,9 +27,9 @@ const cure = <impress.slide title="Curing Loops">
    <div class="title">Curing Loops</div>
    
    <ul class="center">
-     <li step="1-"><span class="terse">(<v id="p"/>)* &equiv; (<v id="p"/>; <v id="p"/>)*</span></li>
-     <li step="2-">Re-incarnation indexes [Berry 2002]</li>
-     <li step="3">Extension of the core language [Tardieu 2004]</li>
+     <li step="1-"><span class="terse">(<v id="p"/>)<span class="loop">*</span> &equiv; (<v id="p"/>; <v id="p"/>)<span class="loop">*</span></span></li>
+     <li step="2-">Reincarnation indexes <span class="citation">Berry 2002</span></li>
+     <li step="3">Extension of the core language <span class="citation">Tardieu 2004</span></li>
    </ul>
 </impress.slide>;
    

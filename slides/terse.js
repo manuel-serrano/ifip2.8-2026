@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Tue Jan 13 18:23:31 2026                          */
-/*    Last change :  Mon Jan 26 13:49:21 2026 (serrano)                */
+/*    Last change :  Tue Jan 27 10:21:29 2026 (serrano)                */
 /*    Copyright   :  2026 Manuel Serrano                               */
 /*    -------------------------------------------------------------    */
 /*    Terse syntax                                                     */
@@ -30,18 +30,18 @@ function L(attrs, text) {
 const terse = <impress.slide title="Terse syntax">
    <table>
    <tr><th>_</th><td>0</td></tr>
-   <tr><th><tt>yield</tt></th><td>1</td></tr>
+   <tr class="focus"><th><tt>yield</tt></th><td>1</td></tr>
    <tr><th><tt>emit S()</tt></th><td>!<l>s</l></td></tr>
    <tr><th><tt>if (S.now) <l>p</l> else <l>q</l></tt></th><td><l>s</l> ? <l>p</l>, <l>q</l></td></tr>
-   <tr><th><tt><l>p</l>;<l>q</l></tt></th><td><l>p</l>;<l>q</l></td></tr>
-   <tr><th><tt>loop { <l>p</l> }</tt></th><td><l>p</l>*</td></tr>
-   <tr><th><tt>fork { <l>p</l> } par { <l>q</l> }</tt></th><td><l>p</l>|<l>q</l></td></tr>
+   <tr class="focus"><th><tt><l>p</l>;<l>q</l></tt></th><td><l>p</l>;<l>q</l></td></tr>
+   <tr class="focus"><th><tt>loop { <l>p</l> }</tt></th><td><l>p</l>*</td></tr>
+   <tr class="focus"><th><tt>fork { <l>p</l> } par { <l>q</l> }</tt></th><td><l>p</l>|<l>q</l></td></tr>
    <tr><th><tt>signal S <l>p</l></tt></th><td><l>p</l>\<l>s</l></td></tr>
    <tr class="skip"><th><tt>lbl: { <l>p</l> }</tt></th><td>{<l>p</l>}</td></tr>
    <tr class="skip"><th><tt>break lbl</tt></th><td><l>k</l></td></tr>
    <tr class="skip"><th><tt>suspend { <l>p</l> } when (S.now)</tt></th><td><l>s</l> &sup; <l>p</l></td></tr>
    </table>
-   <span step="1">&nbsp;</span>
+   <span step="2"/>
 </impress.slide>
    
 /*---------------------------------------------------------------------*/
@@ -86,7 +86,12 @@ tt .L {
    transition: 1s all;
 }
 
-[data-step="1"] .skip {
+[data-step="1"] .skip,
+[data-step="2"] .skip {
    opacity: 0.3;
+}
+
+[data-step="2"] .focus {
+   color: var(--blueverydark);
 }
 </style>;

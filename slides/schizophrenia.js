@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Mar 19 07:14:05 2025                          */
-/*    Last change :  Mon Jan 26 10:55:35 2026 (serrano)                */
+/*    Last change :  Tue Jan 27 09:26:36 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Schizophrenia                                                    */
@@ -48,7 +48,7 @@ const schizophrenia = <impress.slide title="Schizophrenia">
    <div class="scroll">
      <div class="codes">
    <div class="terse">(!<V class="var emit" id="s"/>; <span class="schizo" step="1-9">(0 | </span><span class="yield">1</span><span class="schizo" step="1-6">)</span>)<span class="loop">*</span></div>
-       <div class="code" step="2-9">
+       <div class="code" step="2-10">
          <lstinputlisting language="hiphop" src="src/schizophrenia.hh.mjs"/>
        </div>
    
@@ -58,9 +58,9 @@ const schizophrenia = <impress.slide title="Schizophrenia">
           </div>
        </div>
    
-       <div class="code" step="4-9">
-         <div class="terse terse2">(<span class="schizo" step="1-9">0 | </span><span class="yield">1</span><span class="schizo" step="1-6"></span>)<span class="loop">*</span></div>
-          <div class="svgcontainer">
+       <div class="code" step="4-10">
+         <div class="terse terse2">(<span class="schizo" step="1-10">0 | </span><span class="yield">1</span><span class="schizo" step="1-6"></span>)<span class="loop">*</span></div>
+          <div id="zoom" class="svgcontainer">
              ${svg({}, zl2)}
           </div>
        </div>
@@ -143,6 +143,7 @@ pre.hiphop .fontifier-prog-reserved.fork + * + .fontifier-prog-operator {
    top: -11ex;      
 }
   
+[data-step="10"] .codes,
 [data-step="9"] .codes,
 [data-step="8"] .codes,
 [data-step="7"] .codes,
@@ -152,6 +153,17 @@ pre.hiphop .fontifier-prog-reserved.fork + * + .fontifier-prog-operator {
    top: -24ex;      
 }
   
+[data-step="10"] .susp,
+[data-step="10"] .kill,
+[data-step="10"] .k2,
+[data-step="10"] .etc,
+[data-step="10"] .e,
+[data-step="10"] .e2,
+[data-step="10"] .susp_and_not_kill,
+[data-step="10"] .susp_and_not_kill_and_reg,
+[data-step="10"] svg .circuit.box path,
+[data-step="10"] svg .synchronizer path.synchronizer,
+[data-step="10"] svg .synchronizer text.synchronizer,
 [data-step="9"] .susp,
 [data-step="9"] .kill,
 [data-step="9"] .k2,
@@ -271,7 +283,6 @@ pre.hiphop .fontifier-prog-reserved.fork + * + .fontifier-prog-operator {
 [data-step="8"] svg .par.sync.qsynck1.andk1 path,
 [data-step="8"] svg .par.sync.qsynck0.andk0 path,
 [data-step="8"] svg .par.sync.qsynck0.qsynck1 path,
-[data-step="8"] svg .par.xem.q path,
 [data-step="8"] svg .par.sel path,
 [data-step="8"] svg .loop.sel path,
 [data-step="8"] svg .par.sel.xem.q path,
@@ -285,6 +296,7 @@ pre.hiphop .fontifier-prog-reserved.fork + * + .fontifier-prog-operator {
    stroke-width: 4px;
 }
 
+[data-step="8"] svg .par.xem.qsynck0.q path,
 [data-step="8"] svg .loop.k0.k00 path,
 [data-step="8"] svg .par.sync.xem.qsynck0.q path,
 [data-step="8"] svg .par.sel.xem.p path,
@@ -302,7 +314,6 @@ pre.hiphop .fontifier-prog-reserved.fork + * + .fontifier-prog-operator {
 [data-step="9"] svg .par.sync.qsynck1.andk1 path,
 [data-step="9"] svg .par.sync.qsynck0.andk0 path,
 [data-step="9"] svg .par.sync.qsynck0.qsynck1 path,
-[data-step="9"] svg .par.xem.q path,
 [data-step="9"] svg .par.sel path,
 [data-step="9"] svg .loop.sel path,
 [data-step="9"] svg .par.sel.xem.q path,
@@ -313,10 +324,11 @@ pre.hiphop .fontifier-prog-reserved.fork + * + .fontifier-prog-operator {
 [data-step="9"] svg .par.k0.synck0.q path,
 [data-step="9"] svg .res path {
    stroke: var(--on-color);
-   stroke-width: 2px;
+   stroke-width: 4px;
 }
 
-[data-step="9"] svg .loop.k0 path,
+[data-step="9"] svg .par.xem.qsynck0.q path,
+[data-step="9"] svg .loop.k0.k00 path,
 [data-step="9"] svg .par.sync.xem.qsynck0.q path,
 [data-step="9"] svg .par.sel.xem.p path,
 [data-step="9"] svg .par.sel.p path,
@@ -327,36 +339,41 @@ pre.hiphop .fontifier-prog-reserved.fork + * + .fontifier-prog-operator {
 [data-step="9"] svg .nothing.k1 path,
 [data-step="9"] svg .go.boot path {
    stroke: var(--off-color);
-   stroke-width: 2px;
+   stroke-width: 4px;
 }
 
-[data-step="9"] svg .nothing.go path,
-[data-step="9"] svg .par.go.xem.q path,
-[data-step="9"] svg .par.andk0.k0 path,
-[data-step="9"] svg .par.xem.synck0.p path,
-[data-step="9"] svg .loop.k1 path,
-[data-step="9"] svg .par.andk1.k1 path,
-[data-step="9"] svg .par.synck0.synck1.p path,
-[data-step="9"] svg .par.sync.andk0 path,
-[data-step="9"] svg .par.sync.psynck0.andk0 path,
-[data-step="9"] svg .par.sync.usynck0.andk0 path,
-[data-step="9"] svg .par.sync.psynck0 path,
-[data-step="9"] svg .par.sync.usynck0 path,
-[data-step="9"] svg .par.sync.psynck1 path,
-[data-step="9"] svg .par.sync.usynck1 path,
-[data-step="9"] svg .par.sync.qsynck1 path,
-[data-step="9"] svg .par.sync.andk1 path,
-[data-step="9"] svg .loop.k0.go path,
-[data-step="9"] svg .par.synck0.synck1.q path,
-[data-step="9"] svg .par.xem.p path,
-[data-step="9"] svg .par.k1.qsynck1.q path,
-[data-step="9"] svg .par.k1.synck1.q path,
-[data-step="9"] svg .par.k0.synck0.p path,
-[data-step="9"] svg .toreg path,
-[data-step="9"] svg .nothing.k0 path,
-[data-step="9"] svg .go_and_not_kill path,
-[data-step="9"] svg .pause.k1 path,
-[data-step="9"] svg .go path {
+[data-step="9"] #zoom {
+   transition: 1s all;
+   transform: scale(2.2) translate(-250px, -50px);
+}
+
+[data-step="10"] svg .nothing.go path,
+[data-step="10"] svg .par.go.xem.q path,
+[data-step="10"] svg .par.andk0.k0 path,
+[data-step="10"] svg .par.xem.synck0.p path,
+[data-step="10"] svg .loop.k1 path,
+[data-step="10"] svg .par.andk1.k1 path,
+[data-step="10"] svg .par.synck0.synck1.p path,
+[data-step="10"] svg .par.sync.andk0 path,
+[data-step="10"] svg .par.sync.psynck0.andk0 path,
+[data-step="10"] svg .par.sync.usynck0.andk0 path,
+[data-step="10"] svg .par.sync.psynck0 path,
+[data-step="10"] svg .par.sync.usynck0 path,
+[data-step="10"] svg .par.sync.psynck1 path,
+[data-step="10"] svg .par.sync.usynck1 path,
+[data-step="10"] svg .par.sync.qsynck1 path,
+[data-step="10"] svg .par.sync.andk1 path,
+[data-step="10"] svg .loop.k0.go path,
+[data-step="10"] svg .par.synck0.synck1.q path,
+[data-step="10"] svg .par.xem.p path,
+[data-step="10"] svg .par.k1.qsynck1.q path,
+[data-step="10"] svg .par.k1.synck1.q path,
+[data-step="10"] svg .par.k0.synck0.p path,
+[data-step="10"] svg .toreg path,
+[data-step="10"] svg .nothing.k0 path,
+[data-step="10"] svg .go_and_not_kill path,
+[data-step="10"] svg .pause.k1 path,
+[data-step="10"] svg .go path {
    stroke: var(--bottom-color);
    stroke-width: 4px;
 }

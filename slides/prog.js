@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Thu Jan 22 20:09:22 2026 (serrano)                */
+/*    Last change :  Tue Jan 27 10:44:56 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Prog                                                            */
@@ -36,6 +36,8 @@ prog.css = <style>
    font-size: 70%;
    margin-left: auto;
    margin-right: auto;
+   margin-bottom: 2ex;
+   margin-top: 0.5ex;
    text-align: center;
 }
 
