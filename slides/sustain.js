@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Tue Jan 27 09:10:19 2026 (serrano)                */
+/*    Last change :  Tue Jan 27 11:08:15 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Sustain                                                          */
@@ -51,23 +51,6 @@ div.svgcontainer {
    margin-right: auto;
    text-align: center;
    margin-bottom: 1ex;
-}
-
-.var.emit,
-.var.signal {
-  color: var(--blueviolet);
-}
-
-.yield {
-   color: var(--red);
-}
-
-.loop {
-   color: var(--orange);
-}
-
-.L {
-   font-family: "Latin Modern Roman";
 }
 
 .sustain-seq, .sustain-loop {
