@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Tue Jan 27 08:42:26 2026 (serrano)                */
+/*    Last change :  Wed Jan 28 19:38:31 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Pause                                                            */
@@ -176,7 +176,7 @@ svg .reg text.reg {
    stroke: var(--s-rule-color);
 }
 [data-step="5"] svg .reg text {
-   stroke: var(--s-rule-color);
+   fill: var(--s-rule-color);
 }
 [data-step="5"] svg circle.go {
    fill: var(--s-rule-color);
@@ -186,7 +186,7 @@ svg .reg text.reg {
 }
 
 [data-step="6"] svg .reg text {
-   stroke: var(--s-rule-color);
+   fill: var(--s-rule-color);
 }
 
 [data-step="6"] .r_pause .hat {
@@ -234,6 +234,6 @@ svg .reg text.reg {
 }
 
 [data-step="7"] svg .reg text {
-   stroke: var(--r-rule-color);
+   fill: var(--r-rule-color);
 }
 </style>;

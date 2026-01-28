@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Tue Jan 27 09:03:06 2026 (serrano)                */
+/*    Last change :  Wed Jan 28 19:37:39 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Sequence                                                         */
@@ -34,6 +34,13 @@ const seq = <impress.slide title="Sequence">
 seq.css = <style>
 div.svgcontainer {
    width: 45%;
+}
+
+.susp,
+.kill,
+.k2,
+.etc {
+   opacity: 0.3;
 }
 
 [data-step="1"] svg .k0-to-go path {

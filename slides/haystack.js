@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Mar 19 07:14:05 2025                          */
-/*    Last change :  Tue Jan 27 09:56:02 2026 (serrano)                */
+/*    Last change :  Wed Jan 28 19:35:17 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Haystack                                                         */
@@ -112,7 +112,7 @@ svg * {
 [data-step="2"] {
    transition: 1s all;
    transform-origin: center center;
-   transform: scale(2) translate(-50px, -50px);
+   transform: scale(2) translate(-35px, -50px);
 }
 
 [data-step="4"] {
@@ -175,7 +175,7 @@ svg .box path.circuit {
 
 .footnote {
    bottom: 12ex;
-   right: 11.5em;
+   right: 12em;
    font-size: 30%;
 }
 </style>

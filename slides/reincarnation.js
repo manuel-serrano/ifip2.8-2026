@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Mar 19 07:14:05 2025                          */
-/*    Last change :  Wed Jan 21 13:39:33 2026 (serrano)                */
+/*    Last change :  Wed Jan 28 19:44:24 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Reincarnation                                                    */
@@ -32,7 +32,7 @@ const reincarnation = <impress.slide title="Reincarnation">
          <lstinputlisting language="hiphop" src="src/reincarnation.hh.mjs" linerange="1-15"/>
        </div>
    
-       <div class="terse" step="2">(<span class="yield">1</span>; <V id="s"/>.<span class="pre">pre</span> ? !<V class="var emit" id="o"/>, !<V class="var emit" id="s"/>\<V class="var signal" id="s"/>)*</div>
+       <div class="terse" step="2">(<span class="yield">1</span>; <V id="s"/>.<span class="pre">pre</span> ? !<V class="var emit" id="o"/>, !<V class="var emit" id="s"/>\<V class="var signal" id="s"/>)<span class="loop">*</span></div>
        <div class="code" step="2">
          <lstinputlisting language="hiphop" src="src/reincarnation.hh.mjs" linerange="17-31"/>
        </div>
