@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:24:34 2015                          */
-/*    Last change :  Tue Jan 27 10:25:07 2026 (serrano)                */
+/*    Last change :  Wed Jan 28 12:33:03 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    The proof inside loop                                            */
@@ -31,10 +31,17 @@ const constructive = <impress.slide title="Constructive">
      loadPDF("pdf/book.pdf")
 	.then(pdf => {
 	   showPage(pdf, "constructive-title", 1, { scale, x: -0, y: -400 });
-	   showPage(pdf, "constructive-sem1", 64, { scale, x: 100, y: -300 });
-	   showPage(pdf, "constructive-state", 86, { scale, x: 100, y: -300 });
+	   showPage(pdf, "constructive-chapter1", 10, { scale, x: -0, y: -400 });
+	   showPage(pdf, "constructive-chapter2", 20, { scale, x: -0, y: -400 });
+	   showPage(pdf, "constructive-chapter3", 28, { scale, x: -0, y: -400 });
+	   showPage(pdf, "constructive-chapter4", 30, { scale, x: -0, y: -400 });
+	   showPage(pdf, "constructive-chapter5", 36, { scale, x: -0, y: -400 });
+	   showPage(pdf, "constructive-chapter6", 64, { scale, x: 100, y: -300 });
+	   showPage(pdf, "constructive-chapter7", 36, { scale, x: -0, y: -400 });
+	   showPage(pdf, "constructive-chapter8", 86, { scale, x: 100, y: -300 });
 	   showPage(pdf, "constructive-transition", 87, { scale, x: -10, y: -150 });
 	   showPage(pdf, "constructive-rules", 91, { scale, x: 0, y: -450 });
+	   showPage(pdf, "constructive-chapter9", 100, { scale, x: -0, y: -400 });
 	   showPage(pdf, "constructive-circuit", 104, { scale, x: 100, y: -300 });
 	})
 	.catch(e => {
@@ -48,16 +55,37 @@ const constructive = <impress.slide title="Constructive">
          <canvas id="constructive-title" width="1300" height="990"/>
        </div>
        <div class="page">
-         <canvas id="constructive-sem1" width="1300" height="990"/>
+         <canvas id="constructive-chapter1" width="1300" height="990"/>
        </div>
        <div class="page">
-         <canvas id="constructive-state" width="1300" height="990"/>
+         <canvas id="constructive-chapter2" width="1300" height="990"/>
+       </div>
+       <div class="page">
+         <canvas id="constructive-chapter3" width="1300" height="990"/>
+       </div>
+       <div class="page">
+         <canvas id="constructive-chapter4" width="1300" height="990"/>
+       </div>
+       <div class="page">
+         <canvas id="constructive-chapter5" width="1300" height="990"/>
+       </div>
+       <div class="page">
+         <canvas id="constructive-chapter6" width="1300" height="990"/>
+       </div>
+       <div class="page">
+         <canvas id="constructive-chapter7" width="1300" height="990"/>
+       </div>
+       <div class="page">
+         <canvas id="constructive-chapter8" width="1300" height="990"/>
        </div>
        <div class="page">
          <canvas id="constructive-transition" width="1300" height="990"/>
        </div>
        <div class="page">
          <canvas id="constructive-rules" width="1300" height="990"/>
+       </div>
+       <div class="page">
+         <canvas id="constructive-chapter9" width="1300" height="990"/>
        </div>
        <div class="page">
          <canvas id="constructive-circuit" width="1300" height="990"/>
@@ -108,37 +136,37 @@ div.container {
 }
 
 [data-step="1"] .pages {
-   left: calc(-1300px - 32px - 2px);      
+   left: calc(-1300px*6 - 32px*6 - 2px*6);      
 }
 
 [data-step="2"] .pages {
-   left: calc(-1300px*2 - 32px*2 - 2px*2);      
+   left: calc(-1300px*8 - 32px*8 - 2px*8);      
 }
 
 [data-step="3"] .pages,
 [data-step="4"] .pages {
-   left: calc(-1300px*3 - 32px*3 - 2px*3);      
+   left: calc(-1300px*9 - 32px*9 - 2px*9);      
 }
 
 [data-step="4"] .pages {
    transition: 1s all;
    transform-origin: center center;
-   transform: scale(1.5) translate(-250px, 20px);
+   transform: scale(1.5) translate(-1350px, 20px);
 }
 
 [data-step="5"] .pages,
 [data-step="6"] .pages {
-   left: calc(-1300px*4 - 32px*4 - 2px*4);      
+   left: calc(-1300px*10 - 32px*10 - 2px*10);      
 }
 
 [data-step="6"] .pages {
    transition: 1s all;
    transform-origin: center center;
-   transform: scale(1.5) translate(-750px, -100px);
+   transform: scale(1.5) translate(-1850px, -100px);
 }
 
 [data-step="7"] .pages {
-   left: calc(-1300px*5 - 32px*5 - 2px*5);      
+   left: calc(-1300px*12 - 32px*12 - 2px*12);      
 }
 </style>;
 
