@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Tue Jan 27 09:04:52 2026 (serrano)                */
+/*    Last change :  Thu Feb  5 10:04:44 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Sequence                                                         */
@@ -38,6 +38,7 @@ div.svgcontainer {
 
 .par {
    color: var(--par-color);
+   font-weight: bold;
 }
 
 svg .synchronizer {
@@ -57,6 +58,13 @@ svg .synchronizer text {
 
 svg * {
    transition: 1s all;
+}
+
+.susp,
+.kill,
+.k2,
+.etc {
+   opacity: 0.3;
 }
 
 [data-step="0"] text.etc,

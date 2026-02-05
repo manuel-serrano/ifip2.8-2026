@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Mar 19 07:14:05 2025                          */
-/*    Last change :  Wed Jan 28 19:44:24 2026 (serrano)                */
+/*    Last change :  Thu Feb  5 10:23:13 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Reincarnation                                                    */
@@ -16,12 +16,108 @@ import * as impress from "hopimpress-0.6.*.hz";
 import { LSTINPUTLISTING } from "../listings.js";
 import { V } from "../utils.mjs";
 
-export { reincarnation };
+export { reincarnationTerse as reincarnation };
 
 /*---------------------------------------------------------------------*/
-/*    reincarnation ...                                                */
+/*    reincarnationTerse ...                                           */
 /*---------------------------------------------------------------------*/
-const reincarnation = <impress.slide title="Reincarnation">
+const reincarnationTerse = <impress.slide title="Reincarnation">
+   
+   <div class="title">Reincarnation</div>
+   
+   <div class="terse">(<span class="liberty">let</span> <V class="var signal" id="s"/> <span class="liberty">in</span> <span class="s-rule0">!<V class="var emit" id="s"/>; <span class="yield">1</span></span><span class="r-rule0">; <V class="var read" id="s"/>.<span class="pre">pre</span> ? <span class="r-rule0">!<V class="var emit" id="o"/></span></span>, 0)<span class="loop">*</span></div>
+
+   <div class="terse" step="5-">(<span class="liberty">let</span> <V class="var signal" id="s"/> <span class="liberty">in</span> <span class="s-rule1"><span class="yield">1</span></span><span class="r-rule1">; <V id="s"/>.<span class="pre">pre</span> ?</span> !<V class="var emit" id="o"/>, <span class="r-rule1">!<V class="var emit" id="s"/></span>)<span class="loop">*</span></div>
+
+   <span step="9"/>
+</impress.slide>;
+
+/*---------------------------------------------------------------------*/
+/*    css ...                                                          */
+/*---------------------------------------------------------------------*/
+reincarnationTerse.css = <style>
+.title {
+   margin-bottom: 2ex;
+}
+
+.body {
+   text-align: center;
+   margin-left: auto;
+   margin-right: autor;
+}
+
+.loop {
+   color: var(--orange);
+}
+
+.pre {
+   color: var(--orangedark);
+}
+
+.liberty {
+   color: var(--grey);
+}
+      
+.terse + .terse {
+   margin-top: 2ex;
+}
+
+[data-step="3"] .r-rule0,
+[data-step="2"] .r-rule0 {
+   text-decoration: underline;
+   text-decoration-color: var(--r-rule-color);
+}
+
+[data-step="10"] .r-rule0,
+[data-step="9"] .r-rule0,
+[data-step="8"] .r-rule0,
+[data-step="7"] .r-rule0,
+[data-step="6"] .r-rule0,
+[data-step="5"] .r-rule0,
+[data-step="4"] .r-rule0 {
+   text-decoration: underline;
+   text-decoration-color: var(--r-rule-done-color);
+}
+   
+[data-step="10"] .s-rule0,
+[data-step="9"] .s-rule0,
+[data-step="8"] .s-rule0,
+[data-step="7"] .s-rule0,
+[data-step="6"] .s-rule0,
+[data-step="5"] .s-rule0,
+[data-step="4"] .s-rule0 {
+   text-decoration: underline;
+   text-decoration-color: var(--r-rule-color);
+}
+   
+[data-step="6"] .s-rule1,
+[data-step="1"] .s-rule0 {
+   text-decoration: underline;
+   text-decoration-color: var(--s-rule-color);
+}
+
+[data-step="9"] .r-rule1,
+[data-step="7"] .r-rule1 {
+   text-decoration: underline;
+   text-decoration-color: var(--r-rule-color);
+}
+
+[data-step="8"] .r-rule1 {
+   text-decoration: underline;
+   text-decoration-color: var(--r-rule-done-color);
+}
+
+[data-step="8"] .s-rule1 {
+   text-decoration: underline;
+   text-decoration-color: var(--r-rule-color);
+}
+
+</style>
+
+/*---------------------------------------------------------------------*/
+/*    reincarnationHiphop ...                                          */
+/*---------------------------------------------------------------------*/
+const reincarnationHiphop = <impress.slide title="Reincarnation">
    
    <div class="title">Reincarnation</div>
    
@@ -44,7 +140,7 @@ const reincarnation = <impress.slide title="Reincarnation">
 /*---------------------------------------------------------------------*/
 /*    css ...                                                          */
 /*---------------------------------------------------------------------*/
-reincarnation.css = <style>
+reincarnationHiphop.css = <style>
 .loop {
    color: var(--orange);
 }
@@ -83,5 +179,5 @@ reincarnation.css = <style>
 [data-step="3"] .codes {
    top: -13ex;      
 }
-  
 </style>
+
