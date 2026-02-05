@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 12:03:19 2024                          */
-/*    Last change :  Mon Jan 26 08:06:20 2026 (serrano)                */
+/*    Last change :  Thu Feb  5 09:10:30 2026 (serrano)                */
 /*    Copyright   :  2024-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP 2.8 presentation                                            */
@@ -161,7 +161,7 @@ function slides(width, height) {
       <impress.row class="row-stack" data-x=0 data-y=0>
         ${title}
         ${reactive}
-        ${hiphop}
+        ${model}
         ${terse}
         ${constructive}
       </impress.row>
@@ -204,6 +204,7 @@ function slides(width, height) {
 // chapter 1
 import { title } from "./slides/title.js";
 import { reactive } from "./slides/reactive.js";
+import { model } from "./slides/model.js";
 import { hiphop } from "./slides/hiphop.js";
 import { terse } from "./slides/terse.js";
 import { constructive } from "./slides/constructive.js";

@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:24:34 2015                          */
-/*    Last change :  Thu Jan  8 15:45:11 2026 (serrano)                */
+/*    Last change :  Thu Feb  5 08:55:57 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Talk title                                                       */
@@ -17,20 +17,41 @@ import * as path from "path";
 import { inriaSVG } from "../config.js";
 import * as impress from "@hop/hopimpress";
 
-export { title };
+export { titleKubrik as title };
 
 /*---------------------------------------------------------------------*/
-/*    title ...                                                        */
+/*    titleSocrates ...                                                */
 /*---------------------------------------------------------------------*/
-const title = <impress.slide title="title">
+const titleSocrates = <impress.slide title="title">
    <div class="title-block-title">
-   <div>Math,</div>
-   <div class="self">Programs,</div> 
-      <div>and <span class="important">Electricity</span></div>
+     <div>I have proven <span class="one">one</span> thing:</div>
+     <div class="self">
+       <div>I have proven <span class="important">nothing</span></div>
+     </div>
    </div>
    
    <div class="title-block-authors">
-   <span class="title-conf">Manuel Serrano - Robby Findler</span>
+     <span class="title-conf">Manuel Serrano - Robby Findler</span>
+   </div>
+   
+   <div class="title-block-location">
+      <span class="title-conf">2026</span>
+   </div>
+</impress.slide>
+
+/*---------------------------------------------------------------------*/
+/*    titleKubrik ...                                                  */
+/*---------------------------------------------------------------------*/
+const titleKubrik = <impress.slide title="title">
+   <div class="title-block-title">
+     <div class="important">Dr. Strangeproof</div>
+     <div class="self">
+        <div>or: How I learned to stop Worrying and Love testing</div>
+     </div>
+   </div>
+   
+   <div class="title-block-authors">
+     <span class="title-conf">Manuel Serrano - Robby Findler</span>
    </div>
    
    <div class="title-block-location">
@@ -41,19 +62,27 @@ const title = <impress.slide title="title">
 /*---------------------------------------------------------------------*/
 /*    css ...                                                          */
 /*---------------------------------------------------------------------*/
-title.css = <style>
+titleKubrik.css = <style>
 .body {
    color: var(--grey);
    background-color: var(--background);
    position: absolute;
 }
 
+.one {
+   color: var(--grey);
+}
+
+.self {
+   font-size: 70%;
+}
+			
 .title-block-title {
    color: var(--greydark);
    text-align: center;
    margin-left: auto;
    margin-right: auto;
-   margin-top: 1ex;
+   margin-top: 2ex;
    font-size: 130%;
    font-weight: bold;
 }
@@ -88,3 +117,4 @@ title.css = <style>
 }
 </style>;
 
+//titleKubrik.css = titleSocrates.css = css;

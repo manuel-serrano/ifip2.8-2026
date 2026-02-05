@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Tue Jan 13 18:23:31 2026                          */
-/*    Last change :  Tue Jan 27 10:21:29 2026 (serrano)                */
+/*    Last change :  Thu Feb  5 09:26:38 2026 (serrano)                */
 /*    Copyright   :  2026 Manuel Serrano                               */
 /*    -------------------------------------------------------------    */
 /*    Terse syntax                                                     */
@@ -36,7 +36,7 @@ const terse = <impress.slide title="Terse syntax">
    <tr class="focus"><th><tt><l>p</l>;<l>q</l></tt></th><td><l>p</l>;<l>q</l></td></tr>
    <tr class="focus"><th><tt>loop { <l>p</l> }</tt></th><td><l>p</l>*</td></tr>
    <tr class="focus"><th><tt>fork { <l>p</l> } par { <l>q</l> }</tt></th><td><l>p</l>|<l>q</l></td></tr>
-   <tr><th><tt>signal S <l>p</l></tt></th><td><l>p</l>\<l>s</l></td></tr>
+   <tr class="skip"><th><tt>signal S <l>p</l></tt></th><td><l>p</l>\<l>s</l></td></tr>
    <tr class="skip"><th><tt>lbl: { <l>p</l> }</tt></th><td>{<l>p</l>}</td></tr>
    <tr class="skip"><th><tt>break lbl</tt></th><td><l>k</l></td></tr>
    <tr class="skip"><th><tt>suspend { <l>p</l> } when (S.now)</tt></th><td><l>s</l> &sup; <l>p</l></td></tr>
