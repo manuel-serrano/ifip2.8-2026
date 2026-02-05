@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Jan 14 08:49:10 2026                          */
-/*    Last change :  Tue Jan 27 07:50:58 2026 (serrano)                */
+/*    Last change :  Thu Feb  5 09:40:11 2026 (serrano)                */
 /*    Copyright   :  2026 Manuel Serrano                               */
 /*    -------------------------------------------------------------    */
 /*    Semantics rules                                                  */
@@ -13,7 +13,7 @@
 /*    The module                                                       */
 /*---------------------------------------------------------------------*/
 export { MN, MI, MO, MOVER };
-export { S_TERM, S_PAUSE, R_PAUSE, S_EMIT };
+export { S_TERM, S_NOTHING, S_PAUSE, R_PAUSE, S_EMIT };
 
 /*---------------------------------------------------------------------*/
 /*    Math aliases ...                                                 */
@@ -106,6 +106,26 @@ function S_TERM(attrs) {
               </transition>
             </math:mrow>
           </math:mfrac>
+        </math:mstyle>
+      </math>
+   </rule>;
+}
+
+/*---------------------------------------------------------------------*/
+/*    S_NOTHING ...                                                    */
+/*---------------------------------------------------------------------*/
+function S_NOTHING(attrs) {
+   return <rule name="s-term" class="semantics-premise">
+      <math>
+        <math:mstyle displaystyle="true">
+           <transition>
+             <math><mn>0</mn></math>
+             <arrow>
+               <math:mtd><empty/>,<mit class="mi k">0</mit></math:mtd>
+               <math:mtd><mit>E</mit></math:mtd>
+             </arrow>
+             <math><mn>0</mn></math>
+           </transition>
         </math:mstyle>
       </math>
    </rule>;

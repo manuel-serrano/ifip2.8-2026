@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Wed Jan 28 19:37:39 2026 (serrano)                */
+/*    Last change :  Thu Feb  5 09:57:15 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Sequence                                                         */
@@ -43,9 +43,10 @@ div.svgcontainer {
    opacity: 0.3;
 }
 
-[data-step="1"] svg .k0-to-go path {
+[data-step="1"] svg .k0-to-go path,
+[data-step="1"] svg .seq.go path {
    transition: 1s all;
    stroke-width: var(--active-stroke-width);
-
+   stroke: var(--s-rule-color);
 }
 </style>;

@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Tue Jan 27 08:42:40 2026 (serrano)                */
+/*    Last change :  Thu Feb  5 09:40:46 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    NOTHING                                                          */
@@ -14,7 +14,7 @@
 /*---------------------------------------------------------------------*/
 import * as impress from "@hop/hopimpress";
 import * as circuit from "@hop/hiphop/doc/circuit/circuit.mjs";
-import { S_TERM } from "../semantics.mjs";
+import { S_NOTHING } from "../semantics.mjs";
 import { svg } from "@hop/hiphop/doc/circuit/svg.mjs";
 export { nothing };
 
@@ -26,7 +26,7 @@ const nothing = <impress.slide title="Nothing">
    <table>
      <tr>
        <td class="rule s_term">
-         <S_TERM/>
+         <S_NOTHING/>
        </td>
        <td class="circuit" rowspan="2">
          <div class="svgcontainer" step="1-2">
@@ -62,6 +62,10 @@ td.rule {
    text-align: left;
    vertical-align: top;
    height: 6ex;
+}
+
+td.name {
+   vertical-align: middle;
 }
 
 td.circuit {

@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Wed Jan 28 19:38:31 2026 (serrano)                */
+/*    Last change :  Thu Feb  5 09:51:11 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Pause                                                            */
@@ -60,6 +60,7 @@ const pause = <impress.slide title="Pause" onstep=~{pauseOnStep(event)}>
 pause.css = <style>
 .terse {
    font-size: 70%;
+   font-weight: bold;
    margin-left: auto;
    margin-right: auto;
    text-align: center;
