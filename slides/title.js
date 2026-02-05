@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:24:34 2015                          */
-/*    Last change :  Thu Feb  5 08:55:57 2026 (serrano)                */
+/*    Last change :  Thu Feb  5 14:03:44 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Talk title                                                       */
@@ -46,7 +46,7 @@ const titleKubrik = <impress.slide title="title">
    <div class="title-block-title">
      <div class="important">Dr. Strangeproof</div>
      <div class="self">
-        <div>or: How I learned to stop Worrying and Love testing</div>
+        <div>or: How I learned to stop Worrying and Love the test</div>
      </div>
    </div>
    

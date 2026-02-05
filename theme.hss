@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Mon May 23 10:35:36 2022                          */
-/*    Last change :  Thu Feb  5 11:08:58 2026 (serrano)                */
+/*    Last change :  Thu Feb  5 14:35:05 2026 (serrano)                */
 /*    Copyright   :  2022-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    ECOOP22 theme                                                    */
@@ -39,14 +39,14 @@
     --javascript-color: #ff3506;
     --prog-background: #faf7da;
 
-    --s-rule-color: #ff8d00;
-    --r-rule-color: #369abe;
+    --s-rule-color: #88a655;
+    --r-rule-color: #8329d9;
     --r-rule-done-color: #369abe77;
     --active-stroke-width: 4px;
 
     --on-color: #88a655;
-    --off-color: #8329d9;
-    --bottom-color: #777777;
+    --off-color: #555555;
+    --bottom-color: #ff3506;
 
     --emit-color: #6555C5;
     --loop-color: #ff8d00;
