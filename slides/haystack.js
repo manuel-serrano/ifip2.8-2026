@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Mar 19 07:14:05 2025                          */
-/*    Last change :  Wed Jan 28 19:35:17 2026 (serrano)                */
+/*    Last change :  Thu Feb  5 14:41:03 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Haystack                                                         */
@@ -39,14 +39,14 @@ const pr3 = circuit.prog({ stroke: "var(--orange)", class: "svg-bold loop", box:
 /*---------------------------------------------------------------------*/
 const haystack = <impress.slide title="Haystack">
    <div class="code">
-     <div class="terse">(<span class="schizo">0 | </span><span class="yield">1</span><span class="schizo"></span>)<span class="loop">*</span></div>
+     <div class="terse">(0 <span class="par">|</span> <span class="yield">1</span>)<span class="loop">*</span></div>
      <div class="svgcontainer">
        <div class="svg" step="1-2">${svg({}, pr2)}</div>
        <div class="svg" step="3-4">${svg({}, pr3)}</div>
      </div>
    </div>
 
-   <div step="3" class="footnote"><sup>*</sup>Thanks to Gérard Berry</div>
+   <div step="3" class="footnote"><sup>*</sup>Thanks to GÃ©rard Berry</div>
    <span step="4"/>
 </impress.slide>;
 
@@ -76,7 +76,7 @@ div.svgcontainer {
    text-align: center;
 }
 
-span.schizo {
+span.par {
    font-weight: bold;
    color: var(--blueverydark);
 }
@@ -165,7 +165,7 @@ svg * {
 
 [data-step="4"] svg .loop.go.k0 path,
 [data-step="4"] svg .globalsel.sel path {
-   stroke-width: 8px;
+   stroke-width: 6px;
    opacity: 1;
 }
 
