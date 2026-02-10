@@ -41,7 +41,7 @@
 
     --s-rule-color: #88a655;
     --r-rule-color: #8329d9;
-    --r-rule-done-color: #369abe77;
+    --r-rule-done-color: #8329d977;
     --active-stroke-width: 4px;
 
     --on-color: #88a655;
