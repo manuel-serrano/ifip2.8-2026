@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:24:34 2015                          */
-/*    Last change :  Tue Feb 10 10:15:39 2026 (serrano)                */
+/*    Last change :  Tue Feb 10 16:48:58 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Talk title                                                       */
@@ -73,7 +73,7 @@ const titleKubrik = <impress.slide title="title">
 titleKubrik.css = <style>
 .body {
    color: var(--grey);
-   background-color: #e2dbd5;
+   background-color: var(--background);
    position: absolute;
 }
 
