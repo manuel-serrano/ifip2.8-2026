@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:24:34 2015                          */
-/*    Last change :  Thu Feb  5 14:54:42 2026 (serrano)                */
+/*    Last change :  Tue Feb 10 10:15:39 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Talk title                                                       */
@@ -44,14 +44,22 @@ const titleSocrates = <impress.slide title="title">
 /*---------------------------------------------------------------------*/
 const titleKubrik = <impress.slide title="title">
    <div class="title-block-title">
-     <div class="important">Dr. Strangeproof</div>
-     <div class="self">
-        <div>or: How I learned to stop Worrying and Love testing</div>
+   <div class="poster">Dr. Strangeproof</div>
+     <div class="self poster">
+   <div>Or:</div>
+   <div>How</div>
+   <div>I Learned</div>
+   <div>To</div>
+   <div>Stop</div>
+   <div>Worrying</div>
+   <div>And</div>
+   <div>Love</div>
+<div>Testing</div>
      </div>
    </div>
    
    <div class="title-block-authors">
-     <span class="title-conf">Manuel Serrano - Robby Findler</span>
+   <span class="title-conf">Manuel Serrano &bull; Robby Findler</span>
    </div>
    
    <div class="title-block-location">
@@ -65,8 +73,12 @@ const titleKubrik = <impress.slide title="title">
 titleKubrik.css = <style>
 .body {
    color: var(--grey);
-   background-color: var(--background);
+   background-color: #e2dbd5;
    position: absolute;
+}
+
+.poster {
+   color: #fa3748;
 }
 
 .one {
@@ -74,7 +86,8 @@ titleKubrik.css = <style>
 }
 
 .self {
-   font-size: 70%;
+   font-size: 50%;
+   line-height: 80%;
 }
 			
 .title-block-title {
@@ -82,13 +95,13 @@ titleKubrik.css = <style>
    text-align: center;
    margin-left: auto;
    margin-right: auto;
-   margin-top: 2ex;
+   margin-top: 0.5ex;
    font-size: 130%;
    font-weight: bold;
 }
 
 .title-block-authors {
-   color: var(--grey);
+   color: #0c597a;
    border-top: 2px solid var(--grey);
    width: 15em;
    right: 0;
@@ -98,8 +111,12 @@ titleKubrik.css = <style>
    margin-left: auto;
    margin-right: auto;
    text-align: center;
-   bottom: 4ex;
+   bottom: 3.5ex;
    position: absolute;
+}
+
+.title-block-location .title-conf {
+   color: #555555;
 }
 
 .title-block-location {
@@ -112,7 +129,7 @@ titleKubrik.css = <style>
    margin-left: auto;
    margin-right: auto;
    text-align: center;
-   bottom: 3ex;
+   bottom: 2.5ex;
    position: absolute;
 }
 </style>;

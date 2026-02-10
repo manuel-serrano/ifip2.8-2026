@@ -1,10 +1,10 @@
 /*=====================================================================*/
-/*    serrano/diffusion/talk/oopsla25/slides/conclusion.js             */
+/*    serrano/diffusion/talk/ifip2.8-2026/slides/conclusion.js         */
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:24:34 2015                          */
-/*    Last change :  Thu Oct  2 12:28:35 2025 (serrano)                */
-/*    Copyright   :  2015-25 Manuel Serrano                            */
+/*    Last change :  Tue Feb 10 10:12:54 2026 (serrano)                */
+/*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Sealed Classes objectives                                        */
 /*=====================================================================*/
@@ -21,13 +21,11 @@ export { conclusion };
 /*    conclusion ...                                                   */
 /*---------------------------------------------------------------------*/
 const conclusion = <impress.slide title="conclusion">
-   <div class="title"><span class="important">FST</span> conclusion</div>
-   <div class="center rest">or ... what you will find in the paper</div>
+   <div class="title">Future plans</div>
    <ul class="center">
-     <li>Efficient <tt>fast_flonump</tt></li>
-     <li>4 &micro;-archictures &times; 2 compilers</li>
-     <li>1-tag variant</li>
-     <li>32-bit variant</li>
+     <li>Revise the proof with the new <span class="important">fork</span> compilation</li>
+     <li>Accomodate loop <span class="important">unrolling</span> in the Rock proof</li>
+     <li>Proving <span class="important">reincarnation</span> indexes</li>
    </ul>
 </impress.slide>
 
@@ -42,7 +40,7 @@ tt {
 }
 
 .title {
-   margin-bottom: 0.5ex;
+   margin-top: 1ex;
 }
 
 .rest {
@@ -51,6 +49,13 @@ tt {
    color: var(--greydark);
    margin-bottom: 4ex;
 }
-   
+
+.important {
+   color: var(--orange);
+}
+
+ul {
+   margin-top: 3ex;
+}
 </style>;
 

@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Mar 19 07:14:05 2025                          */
-/*    Last change :  Thu Feb  5 14:41:03 2026 (serrano)                */
+/*    Last change :  Tue Feb 10 10:41:51 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Haystack                                                         */
@@ -163,9 +163,8 @@ svg * {
    opacity: 1;
 }
 
-[data-step="4"] svg .loop.go.k0 path,
-[data-step="4"] svg .globalsel.sel path {
-   stroke-width: 6px;
+[data-step="4"] svg .loop.go.k0 path {
+   stroke-width: 12px;
    opacity: 1;
 }
 

@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 12:03:19 2024                          */
-/*    Last change :  Thu Feb  5 10:10:40 2026 (serrano)                */
+/*    Last change :  Tue Feb 10 10:11:12 2026 (serrano)                */
 /*    Copyright   :  2024-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    IFIP 2.8 presentation                                            */
@@ -195,6 +195,7 @@ function slides(width, height) {
       </impress.row>
       
       <impress.row class="row-stack" data-x=${4 * (width + 128)} data-y=0>
+        ${conclusion}
        	${calibration}
       </impress.row>
       
@@ -235,7 +236,7 @@ import { haystack } from "./slides/haystack.js";
 import { error } from "./slides/error.js";
 
 // conclusion
-/* import { conclusion } from "./slides/conclusion.js";                */
+import { conclusion } from "./slides/conclusion.js";
 import { calibration } from "./slides/calibration.js";
    
 console.log("browse:")
