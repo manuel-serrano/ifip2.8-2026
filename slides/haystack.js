@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Mar 19 07:14:05 2025                          */
-/*    Last change :  Tue Feb 10 10:41:51 2026 (serrano)                */
+/*    Last change :  Tue Feb 10 13:32:56 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Haystack                                                         */
@@ -28,11 +28,11 @@ const zy2 = circuit.pause({ stroke: "var(--red)", class: "svg-bold pause", box: 
 
 const zp2 = circuit.par({ stroke: "var(--blueverydark)", class: "svg-bold par", box: true, x: zn2.x - 200, y: zn2.y - 100}, zn2, zy2);
 const zl2 = circuit.loop({ stroke: "var(--orange)", class: "svg-bold loop", box: true, x: zp2.x - 300, y: zp2.y - 100}, zp2);
-const pr2 = circuit.prog({ stroke: "var(--orange)", class: "svg-bold loop", box: true, x: zl2.x - 300, y: zl2.y - 100}, zl2);
+const pr2 = circuit.prog({ stroke: "var(--greyverydark)", class: "svg-bold prog", box: true, x: zl2.x - 300, y: zl2.y - 100}, zl2);
 
 const zp3 = circuit.par({ stroke: "var(--blueverydark)", synchronizer: "new", class: "svg-bold par", box: true, x: zn2.x - 200, y: zn2.y - 100}, zn2, zy2);
 const zl3 = circuit.loop({ stroke: "var(--orange)", class: "svg-bold loop", box: true, x: zp3.x - 300, y: zp3.y - 100}, zp3);
-const pr3 = circuit.prog({ stroke: "var(--orange)", class: "svg-bold loop", box: true, x: zl3.x - 300, y: zl3.y - 100}, zl3);
+const pr3 = circuit.prog({ stroke: "var(--greyverydark )", class: "svg-bold prog", box: true, x: zl3.x - 300, y: zl3.y - 100}, zl3);
 
 /*---------------------------------------------------------------------*/
 /*    haystack ...                                                     */
@@ -46,7 +46,7 @@ const haystack = <impress.slide title="Haystack">
      </div>
    </div>
 
-   <div step="3" class="footnote"><sup>*</sup>Thanks to GÃ©rard Berry</div>
+   <div step="3" class="footnote"><sup>*</sup>Thanks to G&eacute;rard Berry</div>
    <span step="4"/>
 </impress.slide>;
 
