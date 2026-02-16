@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Thu Jan 22 14:45:47 2026                          */
-/*    Last change :  Tue Feb 10 10:27:53 2026 (serrano)                */
+/*    Last change :  Mon Feb 16 07:44:43 2026 (serrano)                */
 /*    Copyright   :  2026 Manuel Serrano                               */
 /*    -------------------------------------------------------------    */
 /*    Programming Model                                                */
@@ -17,8 +17,6 @@ import { LSTINPUTLISTING } from "../listings.js";
 import { V } from "../utils.mjs";
 
 export { model };
-
-// change the tick animation
 
 /*---------------------------------------------------------------------*/
 /*    model ...                                                        */

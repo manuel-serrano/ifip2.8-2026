@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Thu Jan 22 14:45:47 2026                          */
-/*    Last change :  Mon Jan 26 15:37:44 2026 (serrano)                */
+/*    Last change :  Mon Feb 16 08:00:41 2026 (serrano)                */
 /*    Copyright   :  2026 Manuel Serrano                               */
 /*    -------------------------------------------------------------    */
 /*    HipHop introduction                                              */
@@ -23,19 +23,19 @@ export { hiphop };
 /*---------------------------------------------------------------------*/
 const hiphop = <impress.slide title="Hiphop">
    
-   <div class="title">Hiphop (in one slide)</div>
+   <div class="title"><span class="important">HipHop</span>: Esterel on the Web and IoT</div>
    
    <div class="scroll">
       <div class="codes">
         <div class="header" step="0-">
-   <lstinputlisting language="hiphop" src="src/hiphop.hh.mjs" linerange="2-5"/>
-   </div>
+          <lstinputlisting language="hiphop" src="src/hiphop.hh.mjs" linerange="2-5"/>
+        </div>
         <div class="body" step="1-">
-   <lstinputlisting language="hiphop" src="src/hiphop.hh.mjs" linerange="6-28"/>
-   </div>
+          <lstinputlisting language="hiphop" src="src/hiphop.hh.mjs" linerange="6-28"/>
+        </div>
         <div class="js" step="2">
-   <lstinputlisting language="hiphop" src="src/hiphop.hh.mjs" linerange="29-35"/>
-   </div>
+          <lstinputlisting language="hiphop" src="src/hiphop.hh.mjs" linerange="29-35"/>
+        </div>
      </div>
    </div>
 
@@ -47,6 +47,7 @@ const hiphop = <impress.slide title="Hiphop">
 /*---------------------------------------------------------------------*/
 hiphop.css = <style>
 .title {
+   margin-top: 0.5ex;
    margin-bottom: 0.5ex;
 }
 
@@ -61,7 +62,7 @@ hiphop.css = <style>
 
 div.scroll {
    width: 90%;
-   height: 80%;
+   height: 90%;
    position: relative;
    margin-left: auto;
    margin-right: auto;
@@ -79,11 +80,15 @@ div.scroll {
    padding: 0;
 }
 
+pre {
+   margin: 0;
+}
+
 [data-step="1"] .codes {
-   top: -3ex;
+   top: -2ex;
 }
 
 [data-step="2"] .codes {
-   top: -8ex;
+   top: -7ex;
 }
 </style>

@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:24:34 2015                          */
-/*    Last change :  Wed Jan 28 12:33:03 2026 (serrano)                */
+/*    Last change :  Mon Feb 16 08:13:29 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    The proof inside loop                                            */
@@ -50,7 +50,7 @@ const constructive = <impress.slide title="Constructive">
    </script>
    
    <div class="container">
-     <div class="pages" step="0-7">
+     <div class="pages" step="0-8">
        <div class="page">
          <canvas id="constructive-title" width="1300" height="990"/>
        </div>
@@ -143,29 +143,35 @@ div.container {
    left: calc(-1300px*8 - 32px*8 - 2px*8);      
 }
 
-[data-step="3"] .pages,
-[data-step="4"] .pages {
+[data-step="3"] .pages {
+   left: calc(-1370px*8 - 32px*8 - 2px*8);      
+   transform-origin: center center;
+   transform: scale(3) translate(-1350px, 20px);
+}
+
+[data-step="4"] .pages,
+[data-step="5"] .pages {
    left: calc(-1300px*9 - 32px*9 - 2px*9);      
 }
 
-[data-step="4"] .pages {
+[data-step="5"] .pages {
    transition: 1s all;
    transform-origin: center center;
    transform: scale(1.5) translate(-1350px, 20px);
 }
 
-[data-step="5"] .pages,
-[data-step="6"] .pages {
+[data-step="6"] .pages,
+[data-step="7"] .pages {
    left: calc(-1300px*10 - 32px*10 - 2px*10);      
 }
 
-[data-step="6"] .pages {
+[data-step="7"] .pages {
    transition: 1s all;
    transform-origin: center center;
    transform: scale(1.5) translate(-1850px, -100px);
 }
 
-[data-step="7"] .pages {
+[data-step="8"] .pages {
    left: calc(-1300px*12 - 32px*12 - 2px*12);      
 }
 </style>;

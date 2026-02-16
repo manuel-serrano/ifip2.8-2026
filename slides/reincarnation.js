@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Mar 19 07:14:05 2025                          */
-/*    Last change :  Thu Feb  5 11:26:26 2026 (serrano)                */
+/*    Last change :  Mon Feb 16 08:45:24 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Reincarnation                                                    */
@@ -25,9 +25,9 @@ const reincarnationTerse = <impress.slide title="Reincarnation">
    
    <div class="title">Reincarnation</div>
    
-   <div class="terse">(<span class="liberty">let</span> <V class="var signal" id="s"/> <span class="liberty">in</span> <span class="s-rule0">!<V class="var emit" id="s"/>; <span class="yield">1</span></span><span class="r-rule0">; <V class="var read" id="s"/>.<span class="pre">pre</span> ? !<V class="var emit" id="o"/></span>, 0)<span class="loop">*</span></div>
+   <div class="terse">(<span class="liberty s-rule0">let</span> <V class="var signal s-rule0" id="s"/> <span class="liberty">in</span> <span class="s-rule0">!<V class="var emit" id="s"/>; <span class="yield">1</span></span><span class="r-rule0">; <V class="var read" id="s"/>.<span class="pre">pre</span> ? !<V class="var emit" id="o"/></span>, 0)<span class="loop">*</span></div>
 
-   <div class="terse" step="4-">(<span class="liberty">let</span> <V class="var signal" id="s"/> <span class="liberty">in</span> <span class="s-rule1"><span class="yield">1</span></span><span class="r-rule1">; <V id="s"/>.<span class="pre">pre</span> ?</span> !<V class="var emit" id="o"/>, <span class="r-rule1">!<V class="var emit" id="s"/></span>)<span class="loop">*</span></div>
+   <div class="terse" step="4-">(<span class="liberty s-rule1">let</span> <V class="var signal s-rule1" id="s"/> <span class="liberty">in</span> <span class="s-rule1"><span class="yield">1</span></span><span class="r-rule1">; <V id="s"/>.<span class="pre">pre</span> ?</span> !<V class="var emit" id="o"/>, <span class="r-rule1">!<V class="var emit" id="s"/></span>)<span class="loop">*</span></div>
 
    <span step="8"/>
 </impress.slide>;

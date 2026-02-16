@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Tue Jan 27 09:07:59 2026 (serrano)                */
+/*    Last change :  Mon Feb 16 08:38:58 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Loop                                                             */
@@ -33,5 +33,9 @@ const loop = <impress.slide title="Loop">
 loop.css = <style>
 div.svgcontainer {
    width: 50%;
+}
+
+svg .susp, svg .kill, svg .k2, svg .etc {
+   opacity: 0.3;
 }
 </style>;

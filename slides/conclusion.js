@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Oct 14 14:24:34 2015                          */
-/*    Last change :  Tue Feb 10 10:12:54 2026 (serrano)                */
+/*    Last change :  Mon Feb 16 08:58:32 2026 (serrano)                */
 /*    Copyright   :  2015-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    Sealed Classes objectives                                        */
@@ -52,6 +52,7 @@ tt {
 
 .important {
    color: var(--orange);
+   font-weight: bold;
 }
 
 ul {

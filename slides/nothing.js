@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Sep 17 17:23:15 2025                          */
-/*    Last change :  Thu Feb  5 09:40:46 2026 (serrano)                */
+/*    Last change :  Mon Feb 16 08:25:37 2026 (serrano)                */
 /*    Copyright   :  2025-26 Manuel Serrano                            */
 /*    -------------------------------------------------------------    */
 /*    NOTHING                                                          */
@@ -58,7 +58,7 @@ table {
 
 td.rule {
    font-size: 40%;
-   width: 30%;
+   width: 40%;
    text-align: left;
    vertical-align: top;
    height: 6ex;

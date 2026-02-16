@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Wed Jan 14 08:49:10 2026                          */
-/*    Last change :  Thu Feb  5 09:40:11 2026 (serrano)                */
+/*    Last change :  Mon Feb 16 08:25:04 2026 (serrano)                */
 /*    Copyright   :  2026 Manuel Serrano                               */
 /*    -------------------------------------------------------------    */
 /*    Semantics rules                                                  */
@@ -115,7 +115,7 @@ function S_TERM(attrs) {
 /*    S_NOTHING ...                                                    */
 /*---------------------------------------------------------------------*/
 function S_NOTHING(attrs) {
-   return <rule name="s-term" class="semantics-premise">
+   return <rule name="s-term-exit" class="semantics-premise">
       <math>
         <math:mstyle displaystyle="true">
            <transition>
