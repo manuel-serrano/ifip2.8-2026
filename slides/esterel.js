@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Thu Jan 22 14:45:47 2026                          */
-/*    Last change :  Mon Feb 16 08:08:09 2026 (serrano)                */
+/*    Last change :  Fri Feb 20 09:06:46 2026 (serrano)                */
 /*    Copyright   :  2026 Manuel Serrano                               */
 /*    -------------------------------------------------------------    */
 /*    Programming Model                                                */
@@ -27,9 +27,10 @@ const esterel = <impress.slide title="Esterel">
    
    <ul class="center">
      <li>Created at <span class="mark">CMA</span> and <span class="mark">Inria</span> in the 80s (a French university)</li>
-     <li>Industrialized in the 90s by <span class="mark">Esterel Technologies</span></li>
-     <li>Used in <span class="mark">avionics</span> (Airbus 380, Rafale fighter aircraft)
-     <li>Circuit designed (Intel <span class="mark">USB</span> controller)
+     <li>Industrialized in 2001 by <span class="mark">Esterel Technologies</span></li>
+     <li>Used in <span class="mark">avionics</span> (Rafale fighter aircraft)
+     <li>Circuit designed (Nokia <span class="mark">energy</span> controller, STmicroelectronics)
+     <li>Network prototocols (AT&amp;T)
      <li>Acquired (and killed) by <span class="mark">Ansys</span> (Synopsis)</li>
    </ul>
 </impress.slide>;

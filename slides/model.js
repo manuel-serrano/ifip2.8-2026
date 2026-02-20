@@ -3,7 +3,7 @@
 /*    -------------------------------------------------------------    */
 /*    Author      :  Manuel Serrano                                    */
 /*    Creation    :  Thu Jan 22 14:45:47 2026                          */
-/*    Last change :  Mon Feb 16 07:44:43 2026 (serrano)                */
+/*    Last change :  Fri Feb 20 09:08:04 2026 (serrano)                */
 /*    Copyright   :  2026 Manuel Serrano                               */
 /*    -------------------------------------------------------------    */
 /*    Programming Model                                                */
@@ -27,8 +27,8 @@ const model = <impress.slide title="Programmig Model">
    
    <ul class="center">
      <li stepx="1-">Executed step-by-step (<em>instants</em> or <em>reactions</em>)</li>
-     <li stepx="2-">Infinite loops (one most <span class="important">one</span> iteration per <em>instant</em>)</li>
-     <li stepx="3-">Multiple threads (fork/join)</li>
+     <li stepx="2-">Infinite loops (<span class="important">one</span> iteration per <em>instant</em>)</li>
+     <li stepx="3-">Multiple synchronized threads (fork/join)</li>
      <li stepx="4-">Instantanenous communications via (valued) signals</li>
      <li stepx="5-">Rich control flow operators (escape, abortion, suspension, ...)</li>
    </ul>
