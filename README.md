@@ -32,7 +32,7 @@ Abstract
 
 The [HipHop](https://github.com/manuel-serrano/hiphop) project, whose
 core language is that of the synchronous reactif language Esterel
-[Estere](https://en.wikipedia.org/wiki/Esterel) uses an unusual
+[Esterel](https://en.wikipedia.org/wiki/Esterel) uses an unusual
 compilation pipeline. Instead of producing assembly code, as most
 compilers do, it generates electronic circuits made of AND-gates,
 OR-gates, and registers.  That circuit can then be either interpreted
