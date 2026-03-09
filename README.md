@@ -2,7 +2,7 @@ IFIP 2.8 talk
 =============
 
 These are the slides used for the IFIP'28 Viana Do Castelo talk. They
-introduce the compilation of HipHop.
+introduce the compilation of HipHop to circuit.
 
 ```
 npm install
@@ -20,7 +20,28 @@ npm run talk.node  # to run it with node
 
 and select the URL according to the length of the talk.
 
+
 Requirements
 ------------
 
 The slides must be ran using [Hop](https://github.com/manuel-serrano/hop).
+
+
+Abstract
+--------
+
+The [HipHop](https://github.com/manuel-serrano/hiphop) whose core
+language synchronous reactif language is that of
+[Estere](https://en.wikipedia.org/wiki/Esterel) uses an unusual
+compilation pipeline. Instead of producing assembly code, as most
+compilers do, it generates a electronic circuits made of and-gates,
+or-gates, and registers.  That circuit can then be either interpreted
+or compiled to sequential code.  The compilation to circuits is
+described in the reference book[The Constructive Semantics of Pure
+Esterel](https://www-sop.inria.fr/members/Gerard.Berry/Papers/EsterelConstructiveBook.pdf). It
+has partially been proved correct using the Rocq proof assistant
+[Towards a Coq-verified Chain of Esterel
+Semantics](https://arxiv.org/html/1909.12582v4). In this talk we show
+an error we found in the compiler and we explain where the apparent
+paradox between a Rock proof and a compiler bug comes from. We also
+present the fix that makes the compiler correct.
